@@ -42,7 +42,7 @@ export default function HomePage() {
           topItems={[
             {
               title: "Discreet Clear Aligners",
-              description: "Custom digital aligners providing a virtually invisible, removable alternative to traditional braces for teens and adults.",
+              description: "Custom digital aligners providing a nearly invisible, removable alternative to traditional braces for teens and adults.",
               imageSrc: "https://storage.googleapis.com/webild/default/templates/dentist/services/service3.avif?_wi=1",
             },
             {
