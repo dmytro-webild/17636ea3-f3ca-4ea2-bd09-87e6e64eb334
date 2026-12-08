@@ -15,7 +15,7 @@ export default function Layout() {
           { name: "Home", href: "/" },
           { name: "About", href: "/about" },
           { name: "The difference", href: "/for-families" },
-          { name: "Reviews", href: "/for-teens-young-adults" },
+          { name: "Smile Gallery", href: "/for-teens-young-adults" },
           { name: "First Visit", href: "/first-visit" },
           { name: "Pricing", href: "/pricing" },
           { name: "Contact", href: "/contact" },
