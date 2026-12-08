@@ -147,7 +147,7 @@ export default function HomePage() {
         <ContactCta
           textAnimation="slide-up"
           tag="Begin Your Journey"
-          text="Ready to Request Your Orthodontic Consultation?"
+          text="Ready to start your smile journey? Book a FREE consultation"
           primaryButton={{ text: "Book a FREE Consultation Now", href: "/contact" }}
           secondaryButton={{ text: "Explore Your First Visit", href: "/first-visit" }}
         />
