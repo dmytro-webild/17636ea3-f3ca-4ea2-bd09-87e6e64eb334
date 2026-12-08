@@ -1,10 +1,42 @@
 import { StyleProvider } from "@/components/ui/StyleProvider";
 import SiteBackgroundSlot from "@/components/ui/SiteBackgroundSlot";
 import HeroSplit from "@/components/sections/hero/HeroSplit";
-import FeaturesGridSplit from "@/components/sections/features/FeaturesGridSplit";
-import FeaturesBento from "@/components/sections/features/FeaturesBento";
+import CaseGalleryGrid, { type CaseItem } from "@/components/sections/features/CaseGalleryGrid";
 import FaqTwoColumn from "@/components/sections/faq/FaqTwoColumn";
 import ContactCta from "@/components/sections/contact/ContactCta";
+
+const caseItems: CaseItem[] = [
+  {
+    tag: "Clear Aligners",
+    title: "Case 01 — Clear Aligners, 14 months",
+    description: "Correction of upper arch crowding and smile widening using customized clear aligner trays.",
+  },
+  {
+    tag: "Ceramic Braces",
+    title: "Case 02 — Clear Ceramic Braces, 18 months",
+    description: "Treatment of severe bite misalignment and rotated canine teeth with low-profile ceramic brackets.",
+  },
+  {
+    tag: "Teen Aligners",
+    title: "Case 03 — Teen Clear Aligners, 12 months",
+    description: "Diastema closure and arch leveling with removable clear aligners tailored for high school schedule.",
+  },
+  {
+    tag: "Young Adult",
+    title: "Case 04 — Young Adult Aligners, 15 months",
+    description: "Discreet alignment for young professional preparing for career and milestone events.",
+  },
+  {
+    tag: "Combination Care",
+    title: "Case 05 — Comprehensive Care, 20 months",
+    description: "Full arch correction addressing severe deep bite and spacing with custom retention plan.",
+  },
+  {
+    tag: "Express Aligners",
+    title: "Case 06 — Express Clear Aligners, 10 months",
+    description: "Targeted anterior tooth alignment for minor spacing and quick cosmetic enhancement.",
+  },
+];
 
 export default function ForTeensPage() {
   return (
@@ -15,66 +47,22 @@ export default function ForTeensPage() {
         <HeroSplit
           textAnimation="slide-up"
           tag="For Teens & Young Adults"
-          title="Smile With Confidence at Every Stage of Your Journey"
-          description="High school, college, sports, and early careers are full of big moments. We offer discreet, modern orthodontic options that let you smile cheaply and boldly while achieving your ideal alignment."
-          primaryButton={{ text: "Book a Consultation Now", href: "/contact" }}
-          secondaryButton={{ text: "Explore Treatment Options", href: "/treatments" }}
+          title="Real Results From Real Patients"
+          description="Explore actual smile transformations treated by our doctor, showcasing real alignment results for teens and young adults."
+          primaryButton={{ text: "Book a FREE Consultation Now", href: "/contact" }}
           imageSrc="https://storage.googleapis.com/webild/default/templates/dentist/services/service3.avif?_wi=3"
+          className="pt-8 pb-8 md:py-12"
         />
       </div>
 
-      <div id="teen-options" data-section="teen-options">
-        <FeaturesGridSplit
+      <div id="smile-cases" data-section="smile-cases">
+        <CaseGalleryGrid
           textAnimation="slide-up"
-          tag="Tailored Options"
-          title="Orthodontic Treatment Made for Your Lifestyle"
-          description="Choose the treatment style that fits your personal look, daily routine, and activity level."
-          topItems={[
-            {
-              title: "Virtually Invisible Clear Aligners",
-              description: "Pop them out to eat, brush, or take photos for special occasions. Smooth, transparent aligners designed to fit into busy school and athletic schedules.",
-              imageSrc: "https://storage.googleapis.com/webild/default/templates/dentist/services/service3.avif?_wi=4",
-            },
-            {
-              title: "Clear Ceramic Braces",
-              description: "High-translucency ceramic brackets that blend in with your natural teeth, offering a low-profile look with high precision.",
-              imageSrc: "https://storage.googleapis.com/webild/default/templates/dentist/services/service1.avif?_wi=1",
-            },
-          ]}
-          bottomItem={{
-            title: "Post-Graduate & Young Adult Care",
-            description: "Discreet, high-efficiency options tailored for young professionals preparing for interviews, careers, and milestones.",
-            imageSrc: "https://storage.googleapis.com/webild/default/templates/med-spa/services/service1.webp",
-            primaryButton: { text: "Book a Consultation Now", href: "/contact" },
-          }}
-        />
-      </div>
-
-      <div id="teen-lifestyle" data-section="teen-lifestyle">
-        <FeaturesBento
-          textAnimation="slide-up"
-          tag="Life Uninterrupted"
-          title="Keep Doing Everything You Love"
-          description="Our modern approach means your treatment adapts to your life, not the other way around."
-          features={[
-            {
-              bentoComponent: "icon-text-marquee",
-              title: "No Food Restrictions with Aligners",
-              description: "Enjoy popcorn, apples, pizza, and your favorite treats simply by removing your aligner trays during mealtime.",
-              centerIcon: "Sparkles",
-              marqueeTexts: ["No Food Limits", "Removable Aligners", "Easy Brushing", "Photo Ready"],
-            },
-            {
-              bentoComponent: "info-card-marquee",
-              title: "Sports & Performing Arts Protection",
-              description: "We provide custom sports guards and comfortable aligner designs for brass, woodwinds, and athletic activities.",
-              infoCards: [
-                { icon: "ShieldCheck", label: "Athletics", value: "Custom Sports Guards" },
-                { icon: "Sparkles", label: "Music & Drama", value: "Smooth Comfort" },
-                { icon: "Clock", label: "Appointments", value: "Quick Check-ins" },
-              ],
-            },
-          ]}
+          tag="Smile Gallery"
+          title="Before & After Transformations"
+          description="Browse real clinical outcomes from our patient library. Clinical photos coming soon."
+          items={caseItems}
+          className="py-8 md:py-12"
         />
       </div>
 
@@ -84,6 +72,7 @@ export default function ForTeensPage() {
           tag="Teen FAQs"
           title="Common Questions from Teens & Young Adults"
           description="Everything you want to know about living with aligners or braces."
+          className="py-8 md:py-12"
           items={[
             {
               question: "Will people notice if I am wearing clear aligners?",
@@ -92,14 +81,6 @@ export default function ForTeensPage() {
             {
               question: "How many hours a day do I need to wear aligners?",
               answer: "For best results, aligners should be worn 20 to 22 hours per day, taking them out only to eat, drink non-water beverages, and brush.",
-            },
-            {
-              question: "What happens if I lose an aligner or break a bracket?",
-              answer: "Don't panic! Simply contact our office right away. We keep digital backups of your scan and can quickly replace an aligner or smooth a bracket.",
-            },
-            {
-              question: "Is adult or young adult treatment as effective as teen treatment?",
-              answer: "Absolutely! Teeth can be guided into proper alignment safely at any age. Over 30% of our active orthodontic patients are young adults and adults.",
             },
           ]}
         />
@@ -110,8 +91,9 @@ export default function ForTeensPage() {
           textAnimation="slide-up"
           tag="Start Your Smile Transformation"
           text="Ready to Build a Smile You Love?"
-          primaryButton={{ text: "Book a Consultation Now", href: "/contact" }}
+          primaryButton={{ text: "Book a FREE Consultation Now", href: "/contact" }}
           secondaryButton={{ text: "Explore Treatment Options", href: "/treatments" }}
+          className="py-8 md:py-12"
         />
       </div>
     </StyleProvider>

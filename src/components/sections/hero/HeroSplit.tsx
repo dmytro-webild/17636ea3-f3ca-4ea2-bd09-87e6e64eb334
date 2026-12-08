@@ -3,14 +3,16 @@ import HeroBackgroundSlot from "@/components/ui/HeroBackgroundSlot";
 import TextAnimation from "@/components/ui/TextAnimation";
 import ImageOrVideo from "@/components/ui/ImageOrVideo";
 import ScrollReveal from "@/components/ui/ScrollReveal";
+import { cls } from "@/lib/utils";
 
 type HeroSplitProps = {
   tag: string;
   title: string;
   description: string;
   primaryButton: { text: string; href: string };
-  secondaryButton: { text: string; href: string };
+  secondaryButton?: { text: string; href: string };
   textAnimation: "slide-up" | "fade-blur" | "fade";
+  className?: string;
 } & ({ imageSrc: string; videoSrc?: never } | { videoSrc: string; imageSrc?: never });
 
 const HeroSplit = ({
@@ -22,9 +24,10 @@ const HeroSplit = ({
   imageSrc,
   videoSrc,
   textAnimation,
+  className,
 }: HeroSplitProps) => {
   return (
-    <section aria-label="Hero section" className="relative flex items-center h-fit md:h-svh pt-25 pb-20 md:py-0">
+    <section aria-label="Hero section" className={cls("relative flex items-center h-fit md:h-svh pt-16 pb-14 md:py-0", className)}>
       <HeroBackgroundSlot />
       <div className="flex flex-col md:flex-row items-center gap-12 md:gap-20 w-content-width mx-auto">
         <div className="w-full md:w-1/2">
@@ -51,7 +54,9 @@ const HeroSplit = ({
 
             <div className="flex flex-wrap max-md:justify-center gap-3 mt-2 md:mt-3">
               <Button text={primaryButton.text} href={primaryButton.href} variant="primary"/>
-              <Button text={secondaryButton.text} href={secondaryButton.href} variant="secondary"animationDelay={0.1} />
+              {secondaryButton && (
+                <Button text={secondaryButton.text} href={secondaryButton.href} variant="secondary" animationDelay={0.1} />
+              )}
             </div>
           </div>
         </div>
