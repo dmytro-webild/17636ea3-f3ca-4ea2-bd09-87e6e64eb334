@@ -1,6 +1,7 @@
 import ScrollReveal from "@/components/ui/ScrollReveal";
 import TextAnimation from "@/components/ui/TextAnimation";
 import Button from "@/components/ui/Button";
+import { cls } from "@/lib/utils";
 
 const ContactCta = ({
   tag,
@@ -8,15 +9,17 @@ const ContactCta = ({
   primaryButton,
   secondaryButton,
   textAnimation,
+  className,
 }: {
   tag: string;
   text: string;
   primaryButton: { text: string; href: string };
   secondaryButton: { text: string; href: string };
   textAnimation: "slide-up" | "fade-blur" | "fade";
+  className?: string;
 }) => {
   return (
-    <section aria-label="Contact section" className="py-8 md:py-12">
+    <section aria-label="Contact section" className={cls("py-8 md:py-12", className)}>
       <div className="w-content-width mx-auto">
         <ScrollReveal variant="slide-up">
           <div className="flex flex-col items-center gap-4 md:gap-6 py-6 md:py-8 px-6 md:px-8 rounded card">

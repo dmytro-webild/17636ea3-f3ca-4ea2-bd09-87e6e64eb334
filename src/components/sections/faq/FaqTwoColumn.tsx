@@ -19,6 +19,7 @@ const FaqTwoColumn = ({
   secondaryButton,
   items,
   textAnimation,
+  className,
 }: {
   tag: string;
   title: string;
@@ -27,6 +28,7 @@ const FaqTwoColumn = ({
   secondaryButton?: { text: string; href: string };
   items: FaqItem[];
   textAnimation: "slide-up" | "fade-blur" | "fade";
+  className?: string;
 }) => {
   const [activeIndex, setActiveIndex] = useState<number | null>(null);
 
@@ -73,7 +75,7 @@ const FaqTwoColumn = ({
   );
 
   return (
-    <section aria-label="FAQ section" className="py-20">
+    <section aria-label="FAQ section" className={cls("py-20", className)}>
       <div className="w-content-width mx-auto flex flex-col gap-8 md:gap-10">
         <div className="flex flex-col items-center gap-2">
           <div className="px-3 py-1 mb-1 text-sm card rounded w-fit">
