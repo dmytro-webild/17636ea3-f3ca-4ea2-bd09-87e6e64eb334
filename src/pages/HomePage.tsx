@@ -94,7 +94,7 @@ export default function HomePage() {
               tag: "Step 3",
               title: "03",
               subtitle: "Customized Treatment Plan",
-              description: "Your specialist creates a customized treatment plan detailing expected milestones, estimated duration, and flexible payment arrangements.",
+              description: "Your specialist creates a customized treatment plan detailing expected milestones and estimated duration.",
               imageSrc: "https://storage.googleapis.com/webild/default/templates/dentist/services/service2.avif?_wi=2",
             },
             {
