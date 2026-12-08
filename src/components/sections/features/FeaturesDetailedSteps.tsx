@@ -20,6 +20,7 @@ interface FeaturesDetailedStepsProps {
   steps: StepItem[];
   textAnimation: "slide-up" | "fade-blur" | "fade";
   layout?: "horizontal" | "stacked" | "grid";
+  className?: string;
 }
 
 const FeaturesDetailedSteps = ({
@@ -31,11 +32,12 @@ const FeaturesDetailedSteps = ({
   steps,
   textAnimation,
   layout = "horizontal",
+  className,
 }: FeaturesDetailedStepsProps) => {
   const isHorizontal = layout === "horizontal" || layout === "grid";
 
   return (
-    <section aria-label="Features detailed steps section" className="py-8 md:py-12">
+    <section aria-label="Features detailed steps section" className={cls("py-8 md:py-12", className)}>
       <div className="flex flex-col gap-4 md:gap-6">
         <div className="flex flex-col items-center w-content-width mx-auto gap-2">
           <div className="px-3 py-1 mb-1 text-sm card rounded w-fit">

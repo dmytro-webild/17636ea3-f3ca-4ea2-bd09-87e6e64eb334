@@ -11,6 +11,8 @@ import ChatMarquee from "@/components/ui/ChatMarquee";
 import ChecklistTimeline from "@/components/ui/ChecklistTimeline";
 import MediaStack from "@/components/ui/MediaStack";
 import type { LucideIcon } from "lucide-react";
+import { cls } from "@/lib/utils";
+import { resolveIcon } from "@/utils/resolve-icon";
 
 type IconInput = string | LucideIcon;
 
@@ -38,6 +40,19 @@ const getBentoComponent = (feature: FeatureCard) => {
   }
 };
 
+interface FeaturesBentoProps {
+  tag: string;
+  title: string;
+  description: string;
+  primaryButton?: { text: string; href: string };
+  secondaryButton?: { text: string; href: string };
+  features: FeatureCard[];
+  textAnimation: "slide-up" | "fade-blur" | "fade";
+  className?: string;
+  cardHeightClass?: string;
+  compactStats?: { icon?: IconInput; title: string; value: string }[];
+}
+
 const FeaturesBento = ({
   tag,
   title,
@@ -46,16 +61,11 @@ const FeaturesBento = ({
   secondaryButton,
   features,
   textAnimation,
-}: {
-  tag: string;
-  title: string;
-  description: string;
-  primaryButton?: { text: string; href: string };
-  secondaryButton?: { text: string; href: string };
-  features: FeatureCard[];
-  textAnimation: "slide-up" | "fade-blur" | "fade";
-}) => (
-  <section aria-label="Features bento section" className="py-20">
+  className,
+  cardHeightClass = "h-72",
+  compactStats,
+}: FeaturesBentoProps) => (
+  <section aria-label="Features bento section" className={cls("py-20", className)}>
     <div className="flex flex-col gap-8 md:gap-10">
       <div className="flex flex-col items-center w-content-width mx-auto gap-2">
         <div className="px-3 py-1 mb-1 text-sm card rounded w-fit">
@@ -89,7 +99,7 @@ const FeaturesBento = ({
         <GridOrCarousel>
           {features.map((feature) => (
             <div key={feature.title} className="flex flex-col gap-3 xl:gap-3.5 2xl:gap-4 p-3 xl:p-3.5 2xl:p-4 card rounded h-full">
-              <div className="relative h-72 overflow-hidden rounded p-3 xl:p-3.5 2xl:p-4 bg-foreground/5 shadow shadow-foreground/5">{getBentoComponent(feature)}</div>
+              <div className={cls("relative overflow-hidden rounded p-3 xl:p-3.5 2xl:p-4 bg-foreground/5 shadow shadow-foreground/5", cardHeightClass)}>{getBentoComponent(feature)}</div>
               <div className="flex flex-col gap-1 p-3 xl:p-3.5 2xl:p-4">
                 <h3 className="text-2xl font-semibold leading-snug">{feature.title}</h3>
                 <p className="text-base leading-snug">{feature.description}</p>
@@ -98,6 +108,29 @@ const FeaturesBento = ({
           ))}
         </GridOrCarousel>
       </ScrollReveal>
+
+      {compactStats && compactStats.length > 0 && (
+        <ScrollReveal variant="slide-up">
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-3 md:gap-4 w-content-width mx-auto">
+            {compactStats.map((stat, i) => {
+              const Icon = stat.icon ? resolveIcon(stat.icon) : null;
+              return (
+                <div key={i} className="flex items-center gap-3 p-3.5 md:p-4 card rounded">
+                  {Icon && (
+                    <div className="flex shrink-0 items-center justify-center size-9 md:size-10 secondary-button rounded">
+                      <Icon className="size-4 text-secondary-cta-text" strokeWidth={1.5} />
+                    </div>
+                  )}
+                  <div className="flex flex-col">
+                    <span className="text-xl md:text-2xl font-bold leading-tight">{stat.value}</span>
+                    <span className="text-xs md:text-sm text-foreground/80 leading-snug">{stat.title}</span>
+                  </div>
+                </div>
+              );
+            })}
+          </div>
+        </ScrollReveal>
+      )}
     </div>
   </section>
 );
