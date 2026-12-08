@@ -3,7 +3,6 @@ import SiteBackgroundSlot from "@/components/ui/SiteBackgroundSlot";
 import HeroSplit from "@/components/sections/hero/HeroSplit";
 import FeaturesDetailedSteps from "@/components/sections/features/FeaturesDetailedSteps";
 import FeaturesBento from "@/components/sections/features/FeaturesBento";
-import MetricsIconCards from "@/components/sections/metrics/MetricsIconCards";
 import FaqTwoColumn from "@/components/sections/faq/FaqTwoColumn";
 import ContactCta from "@/components/sections/contact/ContactCta";
 
@@ -23,6 +22,7 @@ We'll explore your smile goals, answer your questions, and provide complimentary
           primaryButton={{ text: "Book a FREE Consultation Now", href: "/contact" }}
           secondaryButton={{ text: "Explore Treatment Options", href: "/treatments" }}
           imageSrc="https://storage.googleapis.com/webild/default/templates/dentist/hero/hero1.avif"
+          className="pt-11 pb-10 md:py-10 md:h-auto"
         />
       </div>
 
@@ -33,6 +33,7 @@ We'll explore your smile goals, answer your questions, and provide complimentary
           title="Your First Appointment in Four Easy Steps"
           description="Here is exactly what happens during your complimentary initial visit at Stillwater Orthodontics."
           layout="horizontal"
+          className="py-5 md:py-8"
           steps={[
             {
               tag: "Step 1",
@@ -72,6 +73,25 @@ We'll explore your smile goals, answer your questions, and provide complimentary
           tag="Patient Checklist"
           title="How to Prepare for Your Consultation"
           description="Everything you need for a smooth, productive first appointment."
+          className="py-13"
+          cardHeightClass="h-50"
+          compactStats={[
+            {
+              icon: "ShieldCheck",
+              title: "Initial Consultation Fee",
+              value: "$0",
+            },
+            {
+              icon: "HeartHandshake",
+              title: "In-House Financing",
+              value: "0% Int.",
+            },
+            {
+              icon: "CreditCard",
+              title: "No credit check",
+              value: "No pressure",
+            },
+          ]}
           features={[
             {
               bentoComponent: "icon-text-marquee",
@@ -94,50 +114,17 @@ We'll explore your smile goals, answer your questions, and provide complimentary
         />
       </div>
 
-      <div id="financial-simplicity" data-section="financial-simplicity">
-        <MetricsIconCards
-          textAnimation="slide-up"
-          tag="Financial Peace of Mind"
-          title="Transparent Pricing & Flexible Payment Options"
-          description="We believe financial considerations should never stand between your family and a healthy, confident smile."
-          metrics={[
-            {
-              icon: "ShieldCheck",
-              title: "Initial Consultation Fee",
-              value: "$0",
-            },
-            {
-              icon: "HeartHandshake",
-              title: "In-House Financing",
-              value: "0% Int.",
-            },
-            {
-              icon: "CreditCard",
-              title: "No credit check",
-              value: "No pressure",
-            },
-          ]}
-        />
-      </div>
-
       <div id="first-visit-faq" data-section="first-visit-faq">
         <FaqTwoColumn
           textAnimation="slide-up"
           tag="First Visit FAQs"
           title="Frequently Asked Questions About Your First Visit"
           description="Answers to common questions before coming to Stillwater Orthodontics."
+          className="py-14"
           items={[
             {
               question: "How long will my initial consultation take?",
               answer: "Plan for approximately 45 to 60 minutes. This gives us ample time for your 3D digital scan, specialist exam, and a thorough discussion of financing and options.",
-            },
-            {
-              question: "Will I get braces or aligners on the same day as my first visit?",
-              answer: "While your initial visit is primarily diagnostic and consultative, in many cases we can accommodate 'Same-Day Starts' if you are eager to begin right away!",
-            },
-            {
-              question: "Are 3D digital scans safe for children?",
-              answer: "Yes! Our intraoral 3D scanners use safe optical light cameras — similar to taking a series of digital photos — with zero radiation or discomfort.",
             },
             {
               question: "What if I don't have orthodontic dental insurance?",
@@ -154,6 +141,7 @@ We'll explore your smile goals, answer your questions, and provide complimentary
           text="Ready to Request Your Complimentary First Visit?"
           primaryButton={{ text: "Book a FREE Consultation Now", href: "/contact" }}
           secondaryButton={{ text: "The difference", href: "/for-families" }}
+          className="py-5 md:py-8"
         />
       </div>
     </StyleProvider>

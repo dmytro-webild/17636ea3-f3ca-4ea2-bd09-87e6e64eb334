@@ -61,7 +61,7 @@ const HeroSplit = ({
           </div>
         </div>
 
-        <ScrollReveal variant="slide-up" delay={0.2} className="w-full md:w-1/2 h-100 md:h-[65vh] md:max-h-[75svh] p-2 xl:p-3 2xl:p-4 card rounded overflow-hidden">
+        <ScrollReveal variant="slide-up" delay={0.2} className={cls("w-full md:w-1/2 h-100 md:h-[65vh] md:max-h-[75svh] p-2 xl:p-3 2xl:p-4 card rounded overflow-hidden", className && "h-80 md:h-[50vh]")}>
           <ImageOrVideo imageSrc={imageSrc} videoSrc={videoSrc} />
         </ScrollReveal>
       </div>

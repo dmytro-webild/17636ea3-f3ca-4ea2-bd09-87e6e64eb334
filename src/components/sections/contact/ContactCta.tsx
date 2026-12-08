@@ -22,7 +22,7 @@ const ContactCta = ({
     <section aria-label="Contact section" className={cls("py-8 md:py-12", className)}>
       <div className="w-content-width mx-auto">
         <ScrollReveal variant="slide-up">
-          <div className="flex flex-col items-center gap-4 md:gap-6 py-6 md:py-8 px-6 md:px-8 rounded card">
+          <div className={cls("flex flex-col items-center gap-4 md:gap-6 py-6 md:py-8 px-6 md:px-8 rounded card", className && "py-4 md:py-6")}>
             <div className="flex flex-col items-center gap-2">
               <div className="px-3 py-1 mb-1 text-sm card rounded w-fit">
                 <p>{tag}</p>
