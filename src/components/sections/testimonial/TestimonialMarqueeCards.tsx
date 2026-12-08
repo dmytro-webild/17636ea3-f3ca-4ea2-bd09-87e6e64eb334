@@ -31,7 +31,7 @@ const TestimonialMarqueeCards = ({
   const bottomRow = testimonials.slice(half);
 
   return (
-    <section aria-label="Testimonials section" className="pt-20 pb-10">
+    <section aria-label="Testimonials section" className="py-16 md:py-18">
       <div className="flex flex-col gap-8 md:gap-10">
         <div className="flex flex-col items-center gap-2 w-content-width mx-auto">
           <div className="px-3 py-1 mb-1 text-sm card rounded w-fit">

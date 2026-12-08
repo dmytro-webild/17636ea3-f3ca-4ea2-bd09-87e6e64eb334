@@ -57,7 +57,7 @@ export default function ContactPage() {
                 </div>
                 <div>
                   <h3 className="text-sm font-semibold text-foreground">Clinic Address</h3>
-                  <p className="text-sm text-foreground/80 mt-1">[Clinic Address, Stillwater]</p>
+                  <p className="text-sm text-foreground/80 mt-1">123 Ortho Lane, Stillwater, MN 55082</p>
                   <p className="text-xs text-foreground/60 mt-0.5">Convenient patient parking available on site</p>
                 </div>
               </div>
@@ -68,7 +68,7 @@ export default function ContactPage() {
                 </div>
                 <div>
                   <h3 className="text-sm font-semibold text-foreground">Phone & Text</h3>
-                  <p className="text-sm text-foreground/80 mt-1">[Phone Number]</p>
+                  <p className="text-sm text-foreground/80 mt-1">651-555-0199</p>
                   <p className="text-xs text-foreground/60 mt-0.5">Call or text for scheduling & emergency questions</p>
                 </div>
               </div>

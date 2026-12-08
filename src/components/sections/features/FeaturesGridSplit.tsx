@@ -37,7 +37,7 @@ const FeaturesGridSplit = ({
   textAnimation,
 }: FeaturesGridSplitProps) => {
   return (
-    <section aria-label="Features section" className="flex flex-col gap-8 md:gap-10 py-20">
+    <section aria-label="Features section" className="flex flex-col gap-8 md:gap-10 py-16 md:py-18">
       <div className="flex flex-col items-center w-content-width mx-auto gap-2">
         <div className="px-3 py-1 mb-1 text-sm card rounded w-fit">
           <p>{tag}</p>

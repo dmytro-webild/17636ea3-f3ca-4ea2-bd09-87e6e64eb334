@@ -35,7 +35,7 @@ const FeaturesDetailedSteps = ({
   const isHorizontal = layout === "horizontal" || layout === "grid";
 
   return (
-    <section aria-label="Features detailed steps section" className={cls("py-12 md:py-16", !isHorizontal && "py-20")}>
+    <section aria-label="Features detailed steps section" className={cls("py-16 md:py-18", !isHorizontal && "py-16 md:py-18")}>
       <div className="flex flex-col gap-8 md:gap-10">
         <div className="flex flex-col items-center w-content-width mx-auto gap-2">
           <div className="px-3 py-1 mb-1 text-sm card rounded w-fit">
