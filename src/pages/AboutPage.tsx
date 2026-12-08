@@ -123,7 +123,7 @@ export default function AboutPage() {
           textAnimation="slide-up"
           tag="Join Our Family"
           text="Experience the Stillwater Difference"
-          primaryButton={{ text: "Book a Consultation Now", href: "/contact" }}
+          primaryButton={{ text: "Book a FREE Consultation Now", href: "/contact" }}
           secondaryButton={{ text: "Explore Treatment Options", href: "/treatments" }}
         />
       </div>
