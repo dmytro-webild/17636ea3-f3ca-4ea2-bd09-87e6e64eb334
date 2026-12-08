@@ -32,7 +32,7 @@ export default function ForFamiliesPage() {
             {
               icon: "Award",
               title: "Orthodontic Specialists",
-              description: "We have years of specialized training in straightening teeth.",
+              description: "Expert care for healthy teeth, proper bites, and jaw development.",
             },
             {
               icon: "Sparkles",
