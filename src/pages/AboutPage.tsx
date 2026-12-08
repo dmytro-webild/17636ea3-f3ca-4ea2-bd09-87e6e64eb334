@@ -107,7 +107,7 @@ export default function AboutPage() {
             {
               icon: "Sparkles",
               title: "100% Digital 3D Scans",
-              value: "Zero Goo",
+              value: "Precision",
             },
             {
               icon: "ShieldCheck",
