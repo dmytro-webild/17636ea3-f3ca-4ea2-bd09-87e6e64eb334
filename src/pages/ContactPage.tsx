@@ -199,7 +199,7 @@ export default function ContactPage() {
                 </div>
 
                 <Button
-                  text="Book a Consultation Now"
+                  text="Book a FREE Consultation Now"
                   variant="primary"
                   animate={false}
                   className="w-full mt-2"
