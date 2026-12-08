@@ -46,7 +46,7 @@ We'll explore your smile goals, answer your questions, and provide complimentary
               tag: "Step 2",
               title: "02",
               subtitle: "Mess-Free 3D Digital Scan",
-              description: "We create an exact 3D digital model of your teeth and jaws in under 3 minutes with zero gooey impressions.",
+              description: "In under three minutes, we capture a detailed 3D model of your teeth and bite using advanced digital scanning technology.",
               imageSrc: "https://storage.googleapis.com/webild/default/templates/dentist/services/service3.avif?_wi=2",
             },
             {
