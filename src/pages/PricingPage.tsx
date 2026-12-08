@@ -30,7 +30,7 @@ export default function PricingPage() {
           title="Clear & Transparent Pricing Plans"
           description="Select your preferred treatment option below. We offer 0% interest monthly payment options and direct insurance processing to fit your family budget."
           primaryButton={{ text: "Book a FREE Consultation Now", href: "/contact" }}
-          className="py-14"
+          className="py-10 md:py-14"
           plans={[
             {
               tag: "Initial Consultation",
@@ -38,35 +38,10 @@ export default function PricingPage() {
               description: "100% Complimentary Visit",
               features: [
                 "Full orthodontic exam with specialist",
-                "High-precision 3D intraoral digital scan",
-                "Custom treatment plan & timeline",
-                "Complete insurance & financing breakdown",
+                "High-precision 3D digital scan",
+                "Custom treatment plan & breakdown",
               ],
-              primaryButton: { text: "Book Free Consultation", href: "/contact" },
-            },
-            {
-              tag: "Early Orthodontic intervention",
-              price: "Starting at $1,500",
-              description: "or ~$99/month with 0% interest financing",
-              features: [
-                "Expanders",
-                "Habit-Breaking Appliances",
-                "Space Maintenance",
-                "Functional Appliances",
-              ],
-              primaryButton: { text: "Choose Metal Braces", href: "/contact" },
-            },
-            {
-              tag: "Orthodontic Re-Treatment",
-              price: "Starting at $4,500",
-              description: "or ~$129/month with 0% interest financing",
-              features: [
-                "Previous Orthodontic Treatment Requiring Further Correction",
-                "Relapse Correction",
-                "Refinement of the bite",
-                "Closing minor spaces",
-              ],
-              primaryButton: { text: "Choose Ceramic Braces", href: "/contact" },
+              primaryButton: { text: "Book a FREE Consultation Now", href: "/contact" },
             },
             {
               tag: "Braces or Clear Aligners",
@@ -74,24 +49,44 @@ export default function PricingPage() {
               highlight: "Most Popular Aesthetic Option",
               description: "or ~$139/month with 0% interest financing",
               features: [
-                "Comprehensive Orthodontic treatment",
-                "Correction of crowding and spacing",
-                "Correction of overbite",
-                "Correction of Jaw-Asymmetry",
+                "Comprehensive orthodontic treatment",
+                "Clear aligners or ceramic/metal braces",
+                "Correction of crowding, spacing & bite",
               ],
-              primaryButton: { text: "Choose Clear Aligners", href: "/contact" },
+              primaryButton: { text: "Book a FREE Consultation Now", href: "/contact" },
+            },
+            {
+              tag: "Early Orthodontic Intervention",
+              price: "Starting at $1,500",
+              description: "or ~$99/month with 0% interest financing",
+              features: [
+                "Palatal expanders & space maintainers",
+                "Habit-breaking appliances",
+                "Functional bite guidance",
+              ],
+              primaryButton: { text: "Book a FREE Consultation Now", href: "/contact" },
+            },
+            {
+              tag: "Orthodontic Re-Treatment",
+              price: "Starting at $4,500",
+              description: "or ~$129/month with 0% interest financing",
+              features: [
+                "Relapse & alignment correction",
+                "Bite refinement & gap closure",
+                "Tailored short-term aligner plan",
+              ],
+              primaryButton: { text: "Book a FREE Consultation Now", href: "/contact" },
             },
             {
               tag: "Retainers & Smile Care",
               price: "Starting at $350",
               description: "Post-treatment retention & care",
               features: [
-                "Custom clear acrylic retention appliances",
-                "Nighttime wear schedule & guidance",
-                "Digital scan storage for easy replacements",
+                "Custom clear retention appliances",
+                "Digital scan storage for replacements",
                 "1-year warranty & fit guarantee",
               ],
-              primaryButton: { text: "Inquire About Retainers", href: "/contact" },
+              primaryButton: { text: "Book a FREE Consultation Now", href: "/contact" },
             },
           ]}
         />
@@ -103,7 +98,7 @@ export default function PricingPage() {
           tag="Pricing FAQ"
           title="Frequently Asked Questions About Treatment Costs"
           description="Have questions about costs, insurance, or payments? Here are clear answers to our patients' top questions."
-          className="py-14"
+          className="py-10 md:py-14"
           items={[
             {
               question: "What is included in the quoted treatment price?",
