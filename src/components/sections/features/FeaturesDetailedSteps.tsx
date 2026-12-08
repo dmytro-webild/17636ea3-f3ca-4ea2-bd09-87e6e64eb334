@@ -35,8 +35,8 @@ const FeaturesDetailedSteps = ({
   const isHorizontal = layout === "horizontal" || layout === "grid";
 
   return (
-    <section aria-label="Features detailed steps section" className={cls("py-16 md:py-18", !isHorizontal && "py-16 md:py-18")}>
-      <div className="flex flex-col gap-8 md:gap-10">
+    <section aria-label="Features detailed steps section" className="py-8 md:py-12">
+      <div className="flex flex-col gap-4 md:gap-6">
         <div className="flex flex-col items-center w-content-width mx-auto gap-2">
           <div className="px-3 py-1 mb-1 text-sm card rounded w-fit">
             <p>{tag}</p>
@@ -47,7 +47,7 @@ const FeaturesDetailedSteps = ({
             variant={textAnimation}
             gradientText={true}
             tag="h2"
-            className="md:max-w-8/10 text-4xl md:text-6xl 2xl:text-7xl leading-[1.15] font-semibold text-center text-balance"
+            className="md:max-w-8/10 text-4xl md:text-5xl xl:text-6xl leading-[1.15] font-semibold text-center text-balance"
           />
 
           <TextAnimation

@@ -18,7 +18,7 @@ const trustItems = [
 
 export default function TrustStrip() {
   return (
-    <section aria-label="Trust highlights" className="py-6 md:py-8">
+    <section aria-label="Trust highlights" className="py-4 md:py-6">
       <div className="w-content-width mx-auto">
         <ScrollReveal variant="slide-up">
           <div className="card rounded p-4 md:p-6 grid grid-cols-1 md:grid-cols-3 gap-4 md:gap-6 items-center">

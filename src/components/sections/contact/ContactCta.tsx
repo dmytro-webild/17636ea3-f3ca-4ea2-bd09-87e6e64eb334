@@ -16,10 +16,10 @@ const ContactCta = ({
   textAnimation: "slide-up" | "fade-blur" | "fade";
 }) => {
   return (
-    <section aria-label="Contact section" className="py-16 md:py-18">
+    <section aria-label="Contact section" className="py-8 md:py-12">
       <div className="w-content-width mx-auto">
         <ScrollReveal variant="slide-up">
-          <div className="flex flex-col items-center gap-8 md:gap-10 py-12 md:py-16 px-6 md:px-8 rounded card">
+          <div className="flex flex-col items-center gap-4 md:gap-6 py-6 md:py-8 px-6 md:px-8 rounded card">
             <div className="flex flex-col items-center gap-2">
               <div className="px-3 py-1 mb-1 text-sm card rounded w-fit">
                 <p>{tag}</p>
@@ -30,7 +30,7 @@ const ContactCta = ({
                 variant={textAnimation}
                 gradientText={true}
                 tag="h2"
-                className="md:max-w-8/10 text-5xl 2xl:text-6xl leading-[1.15] font-semibold text-center text-balance"
+                className="md:max-w-8/10 text-3xl md:text-4xl xl:text-5xl leading-[1.15] font-semibold text-center text-balance"
               />
 
               <div className="flex flex-wrap justify-center gap-3 mt-2 md:mt-3">
