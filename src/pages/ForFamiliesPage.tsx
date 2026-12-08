@@ -115,7 +115,7 @@ export default function ForFamiliesPage() {
           textAnimation="slide-up"
           tag="Family Consultations"
           text="Schedule Your Family's First Visit Today"
-          primaryButton={{ text: "Book a Consultation Now", href: "/contact" }}
+          primaryButton={{ text: "Book a FREE Consultation Now", href: "/contact" }}
           secondaryButton={{ text: "Explore Teen Care", href: "/for-teens-young-adults" }}
         />
       </div>
