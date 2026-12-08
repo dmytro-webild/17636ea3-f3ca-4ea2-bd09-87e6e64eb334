@@ -53,7 +53,7 @@ export default function HomePage() {
           ]}
           bottomItem={{
             title: "Digitally Placed Braces",
-            description: "Digitally placed braces use a 3D scan of your teeth (no gross molds!) and smart software to map the *exact* perfect spot for every bracket before treatment even starts. Think GPS for your smile instead of guesswork — more precision, fewer surprise adjustments, and a faster path to straight teeth. Science, meet your smile",
+            description: "Digital bracket placement uses a 3D scan of your teeth and advanced software to determine the ideal position for every bracket before treatment begins. The result? Greater precision, more predictable results, and a smarter path to your perfect smile.",
             imageSrc: "https://storage.googleapis.com/webild/default/templates/dentist/about/about1.avif?_wi=1",
             primaryButton: { text: "Explore Treatment Options", href: "/treatments" },
             avatarsSrc: [
