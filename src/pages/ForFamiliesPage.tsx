@@ -42,7 +42,7 @@ export default function ForFamiliesPage() {
             {
               icon: "Scan",
               title: "3D Scanning",
-              description: "No goopy molds, just a quick digital scan.",
+              description: "A quick, comfortable scan of your smile.",
             },
             {
               icon: "Clock",
