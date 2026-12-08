@@ -38,7 +38,7 @@ We'll explore your smile goals, answer your questions, and provide complimentary
             {
               tag: "Step 1",
               title: "01",
-              subtitle: "Warm Hospitality & Tour",
+              subtitle: "Welcome & Check-In",
               description: "Our team welcomes you, answers initial questions, and gives your family a brief tour of our modern office.",
               imageSrc: "https://storage.googleapis.com/webild/default/templates/dentist/about/about1.avif?_wi=2",
             },
