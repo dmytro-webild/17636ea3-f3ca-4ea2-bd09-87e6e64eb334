@@ -5,7 +5,6 @@ import TrustStrip from "@/components/sections/features/TrustStrip";
 import FeaturesGridSplit from "@/components/sections/features/FeaturesGridSplit";
 import FactTilesRow from "@/components/sections/features/FactTilesRow";
 import FeaturesDetailedSteps from "@/components/sections/features/FeaturesDetailedSteps";
-import TestimonialMarqueeCards from "@/components/sections/testimonial/TestimonialMarqueeCards";
 import ContactCta from "@/components/sections/contact/ContactCta";
 
 export default function HomePage() {
@@ -103,41 +102,6 @@ export default function HomePage() {
               subtitle: "Gentle Care & Radiant Reveal",
               description: "Enjoy comfortable progress checks along your journey until you celebrate your newly aligned, lifelong confident smile.",
               imageSrc: "https://storage.googleapis.com/webild/default/templates/dentist/hero/hero1.avif?_wi=2",
-            },
-          ]}
-        />
-      </div>
-
-      <div id="testimonials" data-section="testimonials">
-        <TestimonialMarqueeCards
-          textAnimation="slide-up"
-          tag="Patient Stories"
-          title="Trusted by Families Throughout Our Community"
-          description="Read how our compassionate approach and clinical precision have helped patients of all ages smile with genuine confidence."
-          testimonials={[
-            {
-              name: "Parent of Pediatric Patient",
-              role: "Parent of 9-year-old",
-              quote: "Stillwater made my son feel completely at ease during his early consultation. The team took the time to explain everything in a fun, gentle way.",
-              imageSrc: "https://storage.googleapis.com/webild/default/templates/skincare/image5.avif",
-            },
-            {
-              name: "Teen Aligner Patient",
-              role: "High School Junior",
-              quote: "I was worried about having braces during high school, but clear aligners at Stillwater were practically invisible. My friends didn't even notice!",
-              imageSrc: "https://storage.googleapis.com/webild/default/templates/skincare/image6.avif",
-            },
-            {
-              name: "Adult Orthodontic Patient",
-              role: "Working Professional",
-              quote: "As an adult patient, I appreciated the efficiency and respect for my time. The clinical results are incredible, and the atmosphere is top-tier.",
-              imageSrc: "https://storage.googleapis.com/webild/default/templates/skincare/image7.avif",
-            },
-            {
-              name: "Family of Three Patients",
-              role: "Busy Parent",
-              quote: "Having two teens and myself in treatment at the same time sounded daunting, but Stillwater's multi-appointment scheduling made it effortless.",
-              imageSrc: "https://storage.googleapis.com/webild/default/templates/skincare/image8.avif",
             },
           ]}
         />
