@@ -76,7 +76,7 @@ const FaqTwoColumn = ({
 
   return (
     <section aria-label="FAQ section" className={cls("py-20", className)}>
-      <div className={cls("w-content-width mx-auto flex flex-col gap-8 md:gap-10", className && "gap-6 md:gap-7")}>
+      <div className={cls("w-content-width mx-auto flex flex-col gap-8 md:gap-10", className && "gap-5 md:gap-7")}>
         <div className="flex flex-col items-center gap-2">
           <div className="px-3 py-1 mb-1 text-sm card rounded w-fit">
             <p>{tag}</p>

@@ -23,6 +23,7 @@ const PricingHighlightedCards = ({
   secondaryButton,
   plans,
   textAnimation,
+  className,
 }: {
   tag: string;
   title: string;
@@ -31,9 +32,10 @@ const PricingHighlightedCards = ({
   secondaryButton?: { text: string; href: string };
   plans: PricingPlan[];
   textAnimation: "slide-up" | "fade-blur" | "fade";
+  className?: string;
 }) => (
-  <section aria-label="Pricing section" className="py-20">
-    <div className="flex flex-col gap-8 md:gap-10">
+  <section aria-label="Pricing section" className={cls("py-20", className)}>
+    <div className={cls("flex flex-col gap-8 md:gap-10", className && "gap-5 md:gap-7")}>
       <div className="flex flex-col items-center w-content-width mx-auto gap-2">
         <div className="px-3 py-1 mb-1 text-sm card rounded w-fit">
           <p>{tag}</p>
