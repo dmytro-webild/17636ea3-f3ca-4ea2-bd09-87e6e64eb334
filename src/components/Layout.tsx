@@ -52,8 +52,8 @@ export default function Layout() {
             items: [
               { label: "About Stillwater", href: "/about" },
               { label: "Get in Touch", href: "/contact" },
-              { label: "[Clinic Address, Stillwater]", href: "/contact" },
-              { label: "[Phone Number]", href: "/contact" },
+              { label: "123 Ortho Lane, Stillwater, MN 55082", href: "/contact" },
+              { label: "651-555-0199", href: "tel:651-555-0199" },
             ],
           },
         ]}

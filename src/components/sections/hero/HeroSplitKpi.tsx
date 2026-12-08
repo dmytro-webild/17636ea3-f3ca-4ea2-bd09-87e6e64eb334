@@ -17,7 +17,7 @@ type HeroSplitKpiProps = {
   title: string;
   description: string;
   primaryButton: { text: string; href: string };
-  secondaryButton: { text: string; href: string };
+  secondaryButton?: { text: string; href: string };
   kpis: [KpiItem, KpiItem, KpiItem];
   textAnimation: "slide-up" | "fade-blur" | "fade";
 } & ({ imageSrc: string; videoSrc?: never } | { videoSrc: string; imageSrc?: never });
@@ -98,7 +98,9 @@ const HeroSplitKpi = ({
 
             <div className="flex flex-wrap max-md:justify-center gap-3 mt-2 md:mt-3">
               <Button text={primaryButton.text} href={primaryButton.href} variant="primary"/>
-              <Button text={secondaryButton.text} href={secondaryButton.href} variant="secondary"animationDelay={0.1} />
+              {secondaryButton && (
+                <Button text={secondaryButton.text} href={secondaryButton.href} variant="secondary" animationDelay={0.1} />
+              )}
             </div>
           </div>
         </div>

@@ -1,9 +1,9 @@
 import { StyleProvider } from "@/components/ui/StyleProvider";
 import SiteBackgroundSlot from "@/components/ui/SiteBackgroundSlot";
 import HeroSplitKpi from "@/components/sections/hero/HeroSplitKpi";
-import FeaturesMediaCards from "@/components/sections/features/FeaturesMediaCards";
+import TrustStrip from "@/components/sections/features/TrustStrip";
 import FeaturesGridSplit from "@/components/sections/features/FeaturesGridSplit";
-import FeaturesBento from "@/components/sections/features/FeaturesBento";
+import FactTilesRow from "@/components/sections/features/FactTilesRow";
 import FeaturesDetailedSteps from "@/components/sections/features/FeaturesDetailedSteps";
 import TestimonialMarqueeCards from "@/components/sections/testimonial/TestimonialMarqueeCards";
 import ContactCta from "@/components/sections/contact/ContactCta";
@@ -20,7 +20,6 @@ export default function HomePage() {
           title="Orthodontics, thoughtfully done."
           description="Premium orthodontic care, delivered with the warmth and compassion of a neighbourhood practice."
           primaryButton={{ text: "Book a FREE Consultation Now", href: "/contact" }}
-          secondaryButton={{ text: "Explore Treatment Options", href: "/treatments" }}
           imageSrc="https://storage.googleapis.com/webild/default/templates/dentist/hero/hero1.avif?_wi=1"
           kpis={[
             { value: "100%", label: "Personalized Care" },
@@ -31,24 +30,7 @@ export default function HomePage() {
       </div>
 
       <div id="pillars" data-section="pillars">
-        <FeaturesMediaCards
-          textAnimation="slide-up"
-          tag="The Stillwater Standard"
-          title="Care Grounded in Professionalism, Comfort & Innovation"
-          description="We believe great orthodontic care goes far beyond creating beautiful smiles. It creates confidence, trust, and positive experiences that last a lifetime."
-          items={[
-            {
-              title: "Exceptional Clinical Professionalism",
-              description: "Board-quality clinical expertise utilizing modern diagnostics to deliver gentle, precise, and permanent results for every patient.",
-              imageSrc: "https://storage.googleapis.com/webild/default/templates/dentist/about/about1.avif?_wi=1",
-            },
-            {
-              title: "Welcoming & Personalized Experience",
-              description: "A warm, compassionate clinic environment where every family feels heard, valued, and comfortably supported throughout their treatment.",
-              imageSrc: "https://storage.googleapis.com/webild/default/templates/dentist/about/about2.avif?_wi=3",
-            },
-          ]}
-        />
+        <TrustStrip />
       </div>
 
       <div id="treatments-overview" data-section="treatments-overview">
@@ -84,31 +66,7 @@ export default function HomePage() {
       </div>
 
       <div id="family-bento" data-section="family-bento">
-        <FeaturesBento
-          textAnimation="slide-up"
-          tag="Designed For Families"
-          title="A Modern Orthodontic Experience Built Around You"
-          description="From mess-free 3D digital impressions to convenient multi-family scheduling, every detail of Stillwater Orthodontics is engineered for your peace of mind."
-          features={[
-            {
-              bentoComponent: "icon-text-marquee",
-              title: "Mess-Free 3D Digital Scans",
-              description: "Say goodbye to uncomfortable gooey impressions. Our advanced intraoral scanners capture high-resolution 3D models in seconds.",
-              centerIcon: "Sparkles",
-              marqueeTexts: ["100% Digital Scans", "Zero Gooey Putty", "Precision 3D Models", "Fast & Comfortable"],
-            },
-            {
-              bentoComponent: "info-card-marquee",
-              title: "Family-Centric Convenience",
-              description: "We make life easier for busy parents with synchronized appointments and flexible interest-free monthly payments.",
-              infoCards: [
-                { icon: "Users", label: "Scheduling", value: "Multi-Child Visits" },
-                { icon: "HeartHandshake", label: "Financing", value: "0% Interest In-House" },
-                { icon: "ShieldCheck", label: "Consultation", value: "100% Free 3D Exam" },
-              ],
-            },
-          ]}
-        />
+        <FactTilesRow />
       </div>
 
       <div id="process" data-section="process">
