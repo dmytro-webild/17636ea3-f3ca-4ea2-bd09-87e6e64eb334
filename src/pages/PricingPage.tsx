@@ -2,7 +2,6 @@ import { StyleProvider } from "@/components/ui/StyleProvider";
 import SiteBackgroundSlot from "@/components/ui/SiteBackgroundSlot";
 import HeroSplit from "@/components/sections/hero/HeroSplit";
 import PricingHighlightedCards from "@/components/sections/pricing/PricingHighlightedCards";
-import FeaturesBento from "@/components/sections/features/FeaturesBento";
 import FaqTwoColumn from "@/components/sections/faq/FaqTwoColumn";
 import ContactCta from "@/components/sections/contact/ContactCta";
 
@@ -20,6 +19,7 @@ export default function PricingPage() {
           primaryButton={{ text: "Book a FREE Consultation Now", href: "/contact" }}
           secondaryButton={{ text: "Explore Treatment Options", href: "/treatments" }}
           imageSrc="https://storage.googleapis.com/webild/default/templates/dentist/services/service2.avif?_wi=1"
+          className="pt-11 pb-10 md:py-12 md:h-auto"
         />
       </div>
 
@@ -30,6 +30,7 @@ export default function PricingPage() {
           title="Clear & Transparent Pricing Plans"
           description="Select your preferred treatment option below. We offer 0% interest monthly payment options and direct insurance processing to fit your family budget."
           primaryButton={{ text: "Book a FREE Consultation Now", href: "/contact" }}
+          className="py-14"
           plans={[
             {
               tag: "Initial Consultation",
@@ -96,42 +97,17 @@ export default function PricingPage() {
         />
       </div>
 
-      <div id="financial-peace" data-section="financial-peace">
-        <FeaturesBento
-          textAnimation="slide-up"
-          tag="Financial Peace of Mind"
-          title="Flexible Payment Options Made for Families"
-          description="We believe financial considerations should never stand between your family and a radiant, healthy smile."
-          features={[
-            {
-              bentoComponent: "icon-text-marquee",
-              title: "0% Interest In-House Monthly Financing",
-              description: "Customize your down payment and monthly installment plans with zero hidden fees, zero credit checks, and zero interest charges.",
-              centerIcon: "HeartHandshake",
-              marqueeTexts: ["0% Interest Financing", "Custom Down Payments", "Low Monthly Payments", "Zero Hidden Fees"],
-            },
-          ]}
-        />
-      </div>
-
       <div id="pricing-faq" data-section="pricing-faq">
         <FaqTwoColumn
           textAnimation="slide-up"
           tag="Pricing FAQ"
           title="Frequently Asked Questions About Treatment Costs"
           description="Have questions about costs, insurance, or payments? Here are clear answers to our patients' top questions."
+          className="py-14"
           items={[
-            {
-              question: "Is the initial consultation really 100% free?",
-              answer: "Yes! Your initial 60-minute visit includes a full orthodontic evaluation, 3D intraoral digital scan, and personalized treatment review with zero cost and zero obligation.",
-            },
             {
               question: "What is included in the quoted treatment price?",
               answer: "Our quotes are 100% all-inclusive. They cover all diagnostic scans, brackets or aligners, routine adjustment visits, emergency support, and your initial set of retainers.",
-            },
-            {
-              question: "Does dental insurance cover orthodontic care?",
-              answer: "Many dental plans include orthodontic benefits that can pay between $1,000 and $3,000 toward treatment. Our team will verify your benefits and handle all claims directly.",
             },
             {
               question: "What monthly payment options are available?",
@@ -148,6 +124,7 @@ export default function PricingPage() {
           text="Ready to Discover What Your New Smile Will Cost?"
           primaryButton={{ text: "Book a FREE Consultation Now", href: "/contact" }}
           secondaryButton={{ text: "Explore Treatment Options", href: "/treatments" }}
+          className="py-5 md:py-8"
         />
       </div>
     </StyleProvider>
