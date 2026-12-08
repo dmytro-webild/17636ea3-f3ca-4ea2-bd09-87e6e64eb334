@@ -71,9 +71,9 @@ const HeroSplitKpi = ({
   }, []);
 
   return (
-    <section aria-label="Hero section" className="relative flex items-center h-fit md:h-svh pt-25 pb-20 md:py-0">
+    <section aria-label="Hero section" className="relative flex items-center py-8 md:py-12">
       <HeroBackgroundSlot />
-      <div className="flex flex-col md:flex-row items-center gap-12 md:gap-20 w-content-width mx-auto">
+      <div className="flex flex-col md:flex-row items-center gap-6 md:gap-10 w-content-width mx-auto">
         <div className="w-full md:w-1/2">
           <div className="flex flex-col items-center md:items-start gap-3">
             <div className="px-3 py-1 mb-1 text-sm card rounded w-fit">
@@ -85,7 +85,7 @@ const HeroSplitKpi = ({
               variant={textAnimation}
               gradientText={true}
               tag="h1"
-              className="text-7xl 2xl:text-8xl leading-[1.15] font-semibold text-center md:text-left text-balance"
+              className="text-5xl md:text-6xl xl:text-7xl leading-[1.15] font-semibold text-center md:text-left text-balance"
             />
 
             <TextAnimation
@@ -93,7 +93,7 @@ const HeroSplitKpi = ({
               variant={textAnimation}
               gradientText={false}
               tag="p"
-              className="md:max-w-8/10 text-lg md:text-xl leading-snug text-center md:text-left text-balance"
+              className="md:max-w-9/10 text-base md:text-lg leading-snug text-center md:text-left text-balance"
             />
 
             <div className="flex flex-wrap max-md:justify-center gap-3 mt-2 md:mt-3">
@@ -105,7 +105,7 @@ const HeroSplitKpi = ({
           </div>
         </div>
 
-        <div className="relative w-full md:w-1/2 h-100 md:h-[65vh] md:max-h-[75svh]">
+        <div className="relative w-full md:w-1/2 h-64 md:h-[340px] lg:h-[360px]">
           <ScrollReveal variant="slide-up" delay={0.2} className="w-full h-full p-2 xl:p-3 2xl:p-4 card rounded overflow-hidden scale-85">
             <ImageOrVideo imageSrc={imageSrc} videoSrc={videoSrc} />
           </ScrollReveal>

@@ -22,7 +22,7 @@ const factTiles = [
 
 export default function FactTilesRow() {
   return (
-    <section aria-label="Key practice facts" className="py-8 md:py-10">
+    <section aria-label="Key practice facts" className="py-4 md:py-6">
       <div className="w-content-width mx-auto">
         <ScrollReveal variant="slide-up">
           <div className="grid grid-cols-2 md:grid-cols-4 gap-3 xl:gap-4">

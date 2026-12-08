@@ -37,7 +37,7 @@ const FeaturesGridSplit = ({
   textAnimation,
 }: FeaturesGridSplitProps) => {
   return (
-    <section aria-label="Features section" className="flex flex-col gap-8 md:gap-10 py-16 md:py-18">
+    <section aria-label="Features section" className="flex flex-col gap-4 md:gap-6 py-8 md:py-12">
       <div className="flex flex-col items-center w-content-width mx-auto gap-2">
         <div className="px-3 py-1 mb-1 text-sm card rounded w-fit">
           <p>{tag}</p>
@@ -48,7 +48,7 @@ const FeaturesGridSplit = ({
           variant={textAnimation}
           gradientText={true}
           tag="h2"
-          className="md:max-w-8/10 text-6xl 2xl:text-7xl leading-[1.15] font-semibold text-center text-balance"
+          className="md:max-w-8/10 text-4xl md:text-5xl xl:text-6xl leading-[1.15] font-semibold text-center text-balance"
         />
 
         <TextAnimation
@@ -56,7 +56,7 @@ const FeaturesGridSplit = ({
           variant={textAnimation}
           gradientText={false}
           tag="p"
-          className="md:max-w-7/10 text-lg md:text-xl leading-snug text-center text-balance"
+          className="md:max-w-7/10 text-base md:text-lg leading-snug text-center text-balance"
         />
 
         {(primaryButton || secondaryButton) && (
@@ -67,26 +67,26 @@ const FeaturesGridSplit = ({
         )}
       </div>
 
-      <div className="w-content-width mx-auto flex flex-col gap-3 xl:gap-3.5 2xl:gap-4">
-        <ScrollReveal variant="slide-up" className="grid grid-cols-1 md:grid-cols-2 gap-3 xl:gap-3.5 2xl:gap-4">
+      <div className="w-content-width mx-auto flex flex-col gap-3 xl:gap-3.5">
+        <ScrollReveal variant="slide-up" className="grid grid-cols-1 md:grid-cols-2 gap-3 xl:gap-3.5">
           {topItems.map((item) => (
-            <div key={item.title} className="flex flex-col gap-3 xl:gap-3.5 2xl:gap-4 p-3 xl:p-3.5 2xl:p-4 card rounded">
-              <div className="aspect-square rounded overflow-hidden bg-foreground/5 shadow shadow-foreground/5">
+            <div key={item.title} className="flex flex-col gap-3 p-3 xl:p-3.5 card rounded">
+              <div className="aspect-[16/10] rounded overflow-hidden bg-foreground/5 shadow shadow-foreground/5">
                 <ImageOrVideo imageSrc={item.imageSrc} videoSrc={item.videoSrc} />
               </div>
-              <div className="flex flex-col gap-1 p-3 xl:p-3.5 2xl:p-4">
-                <h3 className="text-3xl font-semibold leading-snug text-balance">{item.title}</h3>
-                <p className="text-lg leading-snug text-balance">{item.description}</p>
+              <div className="flex flex-col gap-1 p-2 md:p-3">
+                <h3 className="text-2xl md:text-3xl font-semibold leading-snug text-balance">{item.title}</h3>
+                <p className="text-base leading-snug text-balance">{item.description}</p>
               </div>
             </div>
           ))}
         </ScrollReveal>
 
         <ScrollReveal variant="slide-up">
-          <div className="flex flex-col md:flex-row gap-3 xl:gap-3.5 2xl:gap-4 p-3 xl:p-3.5 2xl:p-4 card rounded">
-            <div className="flex flex-col gap-1 justify-center md:w-1/2 p-3 xl:p-3.5 2xl:p-4">
-              <h3 className="text-3xl font-semibold leading-snug text-balance">{bottomItem.title}</h3>
-              <p className="text-lg leading-snug text-balance">{bottomItem.description}</p>
+          <div className="flex flex-col md:flex-row gap-3 xl:gap-3.5 p-3 xl:p-3.5 card rounded">
+            <div className="flex flex-col gap-1 justify-center md:w-1/2 p-2 md:p-3">
+              <h3 className="text-2xl md:text-3xl font-semibold leading-snug text-balance">{bottomItem.title}</h3>
+              <p className="text-base leading-snug text-balance">{bottomItem.description}</p>
               <div className="flex flex-wrap items-center gap-3 mt-2 md:mt-3">
                 <Button text={bottomItem.primaryButton.text} href={bottomItem.primaryButton.href} variant="primary" />
                 {bottomItem.avatarsSrc && bottomItem.avatarsSrc.length > 0 && (
@@ -94,7 +94,7 @@ const FeaturesGridSplit = ({
                 )}
               </div>
             </div>
-            <div className="md:w-1/2 rounded overflow-hidden bg-foreground/5 shadow shadow-foreground/5">
+            <div className="md:w-1/2 rounded overflow-hidden bg-foreground/5 shadow shadow-foreground/5 aspect-[16/10]">
               <ImageOrVideo imageSrc={bottomItem.imageSrc} videoSrc={bottomItem.videoSrc} />
             </div>
           </div>
