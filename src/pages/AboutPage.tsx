@@ -65,7 +65,7 @@ export default function AboutPage() {
           description="Our clinical team brings years of specialized orthodontic education, clinical expertise, and a passion for patient comfort."
           items={[
             {
-              title: "[Lead Orthodontist, DDS, MS]",
+              title: "Dave Vu  - Orthodontist",
               description: "Board-Certified Orthodontic Specialist dedicated to precision 3D treatment and family-centered care.",
               avatarSrc: "https://storage.googleapis.com/webild/users/user_3MGLJMV28y8bVnP1IkR5dvWEUbT/uploaded-1796787367677-e98wbrb5.png",
               imageSrc: "https://storage.googleapis.com/webild/users/user_3MGLJMV28y8bVnP1IkR5dvWEUbT/uploaded-1796787367677-e98wbrb5.png",
@@ -73,7 +73,7 @@ export default function AboutPage() {
               buttonHref: "/contact",
             },
             {
-              title: "[Clinical Care Director, RDA]",
+              title: "Raisa Catunda - Orthodontist",
               description: "Orthodontic Clinical Supervisor ensuring comfortable, efficient visits for every patient.",
               avatarSrc: "https://storage.googleapis.com/webild/users/user_3MGLJMV28y8bVnP1IkR5dvWEUbT/uploaded-1796788136319-6a0mwrlx.jpg",
               imageSrc: "https://storage.googleapis.com/webild/users/user_3MGLJMV28y8bVnP1IkR5dvWEUbT/uploaded-1796788136319-6a0mwrlx.jpg",
@@ -81,7 +81,7 @@ export default function AboutPage() {
               buttonHref: "/contact",
             },
             {
-              title: "[Patient Experience Coordinator]",
+              title: "Sherif  Elkordy",
               description: "Treatment Advisor assisting with insurance, 0% financing, and convenient multi-family scheduling.",
               avatarSrc: "https://storage.googleapis.com/webild/users/user_3MGLJMV28y8bVnP1IkR5dvWEUbT/uploaded-1796788246711-ptqd5e5z.png",
               imageSrc: "https://storage.googleapis.com/webild/users/user_3MGLJMV28y8bVnP1IkR5dvWEUbT/uploaded-1796788246711-ptqd5e5z.png",
