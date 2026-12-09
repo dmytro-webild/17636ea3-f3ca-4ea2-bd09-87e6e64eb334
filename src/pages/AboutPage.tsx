@@ -66,7 +66,7 @@ export default function AboutPage() {
           items={[
             {
               title: "Dave Vu  - Orthodontist",
-              description: "Board-Certified Orthodontic Specialist dedicated to precision 3D treatment and family-centered care.",
+              description: "",
               avatarSrc: "https://storage.googleapis.com/webild/users/user_3MGLJMV28y8bVnP1IkR5dvWEUbT/uploaded-1796787367677-e98wbrb5.png",
               imageSrc: "https://storage.googleapis.com/webild/users/user_3MGLJMV28y8bVnP1IkR5dvWEUbT/uploaded-1796787367677-e98wbrb5.png",
               buttonText: "Meet Specialist",
