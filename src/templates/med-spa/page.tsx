@@ -41,7 +41,7 @@ export default function MedSpaTemplate() {
             imageSrc="https://storage.googleapis.com/webild/default/templates/med-spa/hero/hero.webp"
             avatarsSrc={[
               "https://storage.googleapis.com/webild/users/user_3MGLJMV28y8bVnP1IkR5dvWEUbT/uploaded-1796787367677-e98wbrb5.png",
-              "https://storage.googleapis.com/webild/default/templates/med-spa/team/team-assistant-1.webp",
+              "https://storage.googleapis.com/webild/users/user_3MGLJMV28y8bVnP1IkR5dvWEUbT/uploaded-1796788136319-6a0mwrlx.jpg",
               "https://storage.googleapis.com/webild/default/templates/med-spa/team/team-doctor-2.webp",
             ]}
             avatarsLabel="Trusted by 2,000+ clients"
@@ -156,7 +156,7 @@ export default function MedSpaTemplate() {
             rating={5}
             author="Olivia M., Botox Client"
             avatars={[
-              { name: "Olivia M.", imageSrc: "https://storage.googleapis.com/webild/default/templates/med-spa/team/team-assistant-1.webp" },
+              { name: "Olivia M.", imageSrc: "https://storage.googleapis.com/webild/users/user_3MGLJMV28y8bVnP1IkR5dvWEUbT/uploaded-1796788136319-6a0mwrlx.jpg" },
               { name: "Rachel S.", imageSrc: "https://storage.googleapis.com/webild/default/templates/med-spa/team/team-assistant-2.webp" },
               { name: "Danielle K.", imageSrc: "https://storage.googleapis.com/webild/default/templates/med-spa/team/team-assistant-3.webp" },
               { name: "Emily T.", imageSrc: "https://storage.googleapis.com/webild/users/user_3MGLJMV28y8bVnP1IkR5dvWEUbT/uploaded-1796787367677-e98wbrb5.png" },
@@ -185,7 +185,7 @@ export default function MedSpaTemplate() {
               {
                 name: "Maria Lopez",
                 role: "Aesthetic Nurse",
-                imageSrc: "https://storage.googleapis.com/webild/default/templates/med-spa/team/team-assistant-1.webp",
+                imageSrc: "https://storage.googleapis.com/webild/users/user_3MGLJMV28y8bVnP1IkR5dvWEUbT/uploaded-1796788136319-6a0mwrlx.jpg",
               },
               {
                 name: "Dr. Natalie Kim",
