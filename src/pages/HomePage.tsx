@@ -47,7 +47,7 @@ export default function HomePage() {
             {
               title: "Modern Ceramic & Metal Braces",
               description: "Low-profile, sleek brackets engineered for maximum comfort, rapid movement, and customizable aesthetic expression.",
-              imageSrc: "https://storage.googleapis.com/webild/default/templates/dentist/services/service1.avif?_wi=2",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3MGLJMV28y8bVnP1IkR5dvWEUbT/uploaded-1796788716190-2utljjwj.png",
             },
           ]}
           bottomItem={{
