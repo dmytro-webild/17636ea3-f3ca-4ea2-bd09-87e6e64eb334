@@ -75,8 +75,8 @@ export default function AboutPage() {
             {
               title: "[Clinical Care Director, RDA]",
               description: "Orthodontic Clinical Supervisor ensuring comfortable, efficient visits for every patient.",
-              avatarSrc: "https://storage.googleapis.com/webild/default/templates/med-spa/team/team-assistant-1.webp",
-              imageSrc: "https://storage.googleapis.com/webild/default/templates/med-spa/team/team-assistant-1.webp",
+              avatarSrc: "https://storage.googleapis.com/webild/users/user_3MGLJMV28y8bVnP1IkR5dvWEUbT/uploaded-1796788136319-6a0mwrlx.jpg",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3MGLJMV28y8bVnP1IkR5dvWEUbT/uploaded-1796788136319-6a0mwrlx.jpg",
               buttonText: "Care Team",
               buttonHref: "/contact",
             },
