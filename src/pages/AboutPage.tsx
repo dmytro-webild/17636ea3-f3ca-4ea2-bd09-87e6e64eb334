@@ -82,7 +82,7 @@ export default function AboutPage() {
             },
             {
               title: "Sherif  Elkordy",
-              description: "Treatment Advisor assisting with insurance, 0% financing, and convenient multi-family scheduling.",
+              description: "",
               avatarSrc: "https://storage.googleapis.com/webild/users/user_3MGLJMV28y8bVnP1IkR5dvWEUbT/uploaded-1796788246711-ptqd5e5z.png",
               imageSrc: "https://storage.googleapis.com/webild/users/user_3MGLJMV28y8bVnP1IkR5dvWEUbT/uploaded-1796788246711-ptqd5e5z.png",
               buttonText: "Scheduling",
