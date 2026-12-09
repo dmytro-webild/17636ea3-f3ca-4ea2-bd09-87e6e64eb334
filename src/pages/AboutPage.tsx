@@ -83,8 +83,8 @@ export default function AboutPage() {
             {
               title: "[Patient Experience Coordinator]",
               description: "Treatment Advisor assisting with insurance, 0% financing, and convenient multi-family scheduling.",
-              avatarSrc: "https://storage.googleapis.com/webild/default/templates/med-spa/team/team-assistant-2.webp",
-              imageSrc: "https://storage.googleapis.com/webild/default/templates/med-spa/team/team-assistant-2.webp",
+              avatarSrc: "https://storage.googleapis.com/webild/users/user_3MGLJMV28y8bVnP1IkR5dvWEUbT/uploaded-1796788246711-ptqd5e5z.png",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3MGLJMV28y8bVnP1IkR5dvWEUbT/uploaded-1796788246711-ptqd5e5z.png",
               buttonText: "Scheduling",
               buttonHref: "/contact",
             },

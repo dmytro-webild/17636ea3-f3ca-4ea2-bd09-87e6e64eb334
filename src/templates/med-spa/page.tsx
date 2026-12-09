@@ -157,7 +157,7 @@ export default function MedSpaTemplate() {
             author="Olivia M., Botox Client"
             avatars={[
               { name: "Olivia M.", imageSrc: "https://storage.googleapis.com/webild/users/user_3MGLJMV28y8bVnP1IkR5dvWEUbT/uploaded-1796788136319-6a0mwrlx.jpg" },
-              { name: "Rachel S.", imageSrc: "https://storage.googleapis.com/webild/default/templates/med-spa/team/team-assistant-2.webp" },
+              { name: "Rachel S.", imageSrc: "https://storage.googleapis.com/webild/users/user_3MGLJMV28y8bVnP1IkR5dvWEUbT/uploaded-1796788246711-ptqd5e5z.png" },
               { name: "Danielle K.", imageSrc: "https://storage.googleapis.com/webild/default/templates/med-spa/team/team-assistant-3.webp" },
               { name: "Emily T.", imageSrc: "https://storage.googleapis.com/webild/users/user_3MGLJMV28y8bVnP1IkR5dvWEUbT/uploaded-1796787367677-e98wbrb5.png" },
               { name: "Sophia L.", imageSrc: "https://storage.googleapis.com/webild/default/templates/med-spa/team/team-doctor-2.webp" },
@@ -180,7 +180,7 @@ export default function MedSpaTemplate() {
               {
                 name: "Emily Wright",
                 role: "Laser Technician",
-                imageSrc: "https://storage.googleapis.com/webild/default/templates/med-spa/team/team-assistant-2.webp",
+                imageSrc: "https://storage.googleapis.com/webild/users/user_3MGLJMV28y8bVnP1IkR5dvWEUbT/uploaded-1796788246711-ptqd5e5z.png",
               },
               {
                 name: "Maria Lopez",
