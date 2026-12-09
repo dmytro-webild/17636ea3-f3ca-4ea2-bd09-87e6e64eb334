@@ -42,7 +42,7 @@ export default function HomePage() {
             {
               title: "Discreet Clear Aligners",
               description: "Custom digital aligners providing a nearly invisible, removable alternative to traditional braces for teens and adults.",
-              imageSrc: "https://storage.googleapis.com/webild/users/user_3MGLJMV28y8bVnP1IkR5dvWEUbT/uploaded-1796789242439-c1hpbbjw.png",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3MGLJMV28y8bVnP1IkR5dvWEUbT/uploaded-1796789546578-9kxl6mb7.png",
             },
             {
               title: "Modern Ceramic & Metal Braces",
