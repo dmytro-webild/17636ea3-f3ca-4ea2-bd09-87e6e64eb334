@@ -42,7 +42,7 @@ export default function HomePage() {
             {
               title: "Discreet Clear Aligners",
               description: "Custom digital aligners providing a nearly invisible, removable alternative to traditional braces for teens and adults.",
-              imageSrc: "https://storage.googleapis.com/webild/users/user_3MGLJMV28y8bVnP1IkR5dvWEUbT/uploaded-1796789546578-9kxl6mb7.png",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3MGLJMV28y8bVnP1IkR5dvWEUbT/uploaded-1796789923291-kbed0n9h.png",
             },
             {
               title: "Modern Ceramic & Metal Braces",
@@ -53,7 +53,7 @@ export default function HomePage() {
           bottomItem={{
             title: "Digitally Placed Braces",
             description: "Digital bracket placement uses a 3D scan of your teeth and advanced software to determine the ideal position for every bracket before treatment begins. The result? Greater precision, more predictable results, and a smarter path to your perfect smile.",
-            imageSrc: "https://storage.googleapis.com/webild/default/templates/dentist/about/about1.avif?_wi=1",
+            imageSrc: "https://storage.googleapis.com/webild/users/user_3MGLJMV28y8bVnP1IkR5dvWEUbT/uploaded-1796789957005-x85sokvy.png",
             primaryButton: { text: "Explore Treatment Options", href: "/treatments" },
             avatarsSrc: [
               "https://storage.googleapis.com/webild/default/templates/skincare/image5.avif",
@@ -80,28 +80,28 @@ export default function HomePage() {
               title: "01",
               subtitle: "Complimentary Consultation",
               description: "Meet our dedicated care team, explore our modern facility, and discuss your smile goals in a relaxed environment.",
-              imageSrc: "https://storage.googleapis.com/webild/default/templates/dentist/about/about1.avif?_wi=2",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3MGLJMV28y8bVnP1IkR5dvWEUbT/uploaded-1796789998594-bb4e8e71.png",
             },
             {
               tag: "Step 2",
               title: "02",
               subtitle: "Precision 3D Digital Scan",
               description: "We capture high-definition digital images to analyze bite alignment, jaw structure, and teeth positioning with sub-millimeter precision.",
-              imageSrc: "https://storage.googleapis.com/webild/default/templates/dentist/services/service3.avif?_wi=2",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3MGLJMV28y8bVnP1IkR5dvWEUbT/uploaded-1796790334397-xhaamemo.png",
             },
             {
               tag: "Step 3",
               title: "03",
               subtitle: "Customized Treatment Plan",
               description: "Your specialist creates a customized treatment plan detailing expected milestones and estimated duration.",
-              imageSrc: "https://storage.googleapis.com/webild/default/templates/dentist/services/service2.avif?_wi=2",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3MGLJMV28y8bVnP1IkR5dvWEUbT/uploaded-1796790376338-om54nh11.png",
             },
             {
               tag: "Step 4",
               title: "04",
               subtitle: "Gentle Care & Radiant Reveal",
               description: "Enjoy comfortable progress checks along your journey until you celebrate your newly aligned, lifelong confident smile.",
-              imageSrc: "https://storage.googleapis.com/webild/default/templates/dentist/hero/hero1.avif?_wi=2",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3MGLJMV28y8bVnP1IkR5dvWEUbT/uploaded-1796790428646-8ktpbe6z.png",
             },
           ]}
         />
