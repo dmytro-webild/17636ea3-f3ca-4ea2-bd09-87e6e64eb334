@@ -54,7 +54,7 @@ We'll explore your smile goals, answer your questions, and provide complimentary
               title: "03",
               subtitle: "Specialist Exam & Options",
               description: "Our orthodontist examines your bite alignment, reviews your 3D digital images, and explains clear treatment options.",
-              imageSrc: "https://storage.googleapis.com/webild/default/templates/dentist/services/service2.avif?_wi=1",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3MGLJMV28y8bVnP1IkR5dvWEUbT/uploaded-1797540909233-kmpj76lx.png",
             },
             {
               tag: "Step 4",
