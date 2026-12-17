@@ -40,7 +40,7 @@ We'll explore your smile goals, answer your questions, and provide complimentary
               title: "01",
               subtitle: "Welcome & Check-In",
               description: "Our team welcomes you, answers initial questions, and gives your family a brief tour of our modern office.",
-              imageSrc: "https://storage.googleapis.com/webild/default/templates/dentist/about/about1.avif?_wi=2",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3MGLJMV28y8bVnP1IkR5dvWEUbT/uploaded-1797540806837-3ez86ckp.png",
             },
             {
               tag: "Step 2",
