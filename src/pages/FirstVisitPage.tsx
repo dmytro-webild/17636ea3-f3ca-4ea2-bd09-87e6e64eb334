@@ -61,7 +61,7 @@ We'll explore your smile goals, answer your questions, and provide complimentary
               title: "04",
               subtitle: "Custom Plan & Financing",
               description: "We review your personalized timeline, transparent pricing, insurance, and 0% interest payment options so you can decide with confidence.",
-              imageSrc: "https://storage.googleapis.com/webild/default/templates/dentist/contact/contact.avif?_wi=2",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3MGLJMV28y8bVnP1IkR5dvWEUbT/uploaded-1797540936860-7d78q5hp.png",
             },
           ]}
         />
