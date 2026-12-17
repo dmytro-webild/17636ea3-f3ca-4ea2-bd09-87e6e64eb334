@@ -71,8 +71,8 @@ export default function ForFamiliesPage() {
             },
             {
               icon: "Video",
-              title: "Video Updates",
-              description: "We provide quick video or text check-ins for parents.",
+              title: "Clinical updates via text",
+              description: "Stay informed all along",
             },
             {
               icon: "Users",
