@@ -47,7 +47,7 @@ We'll explore your smile goals, answer your questions, and provide complimentary
               title: "02",
               subtitle: "Mess-Free 3D Digital Scan",
               description: "In under three minutes, we capture a detailed 3D model of your teeth and bite using advanced digital scanning technology.",
-              imageSrc: "https://storage.googleapis.com/webild/default/templates/dentist/services/service3.avif?_wi=2",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3MGLJMV28y8bVnP1IkR5dvWEUbT/uploaded-1797540836572-io24fmpp.png",
             },
             {
               tag: "Step 3",
