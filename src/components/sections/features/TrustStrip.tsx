@@ -12,7 +12,7 @@ const trustItems = [
   },
   {
     icon: Users,
-    text: "Trusted by 1,000+ local families",
+    text: "Pioners in Stillwater",
   },
 ];
 
