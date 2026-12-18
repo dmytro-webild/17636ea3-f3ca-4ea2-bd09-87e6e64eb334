@@ -90,7 +90,7 @@ export default function ContactPage() {
                 </div>
                 <div>
                   <h3 className="text-sm font-semibold text-foreground">Office Hours</h3>
-                  <p className="text-sm text-foreground/80 mt-1">Monday - Friday: 8-4PM - Weekends by appointment</p>
+                  <p className="text-sm text-foreground/80 mt-1">Monday - Friday: 8-4PM - Weekends by appointment. Closed on Sundays.</p>
                   <p className="text-xs text-foreground/60 mt-0.5">Flexible morning & after-school appointment slots</p>
                 </div>
               </div>
