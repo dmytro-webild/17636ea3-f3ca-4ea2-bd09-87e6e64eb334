@@ -47,7 +47,7 @@ export default function PricingPage() {
               tag: "Braces or Clear Aligners",
               price: "Starting at $6,500",
               highlight: "Most Popular Aesthetic Option",
-              description: "or ~$139/month with 0% interest financing",
+              description: "or ~$136/Bi-Weekly with 0% interest financing",
               features: [
                 "Comprehensive orthodontic treatment",
                 "Clear aligners or ceramic/metal braces",
