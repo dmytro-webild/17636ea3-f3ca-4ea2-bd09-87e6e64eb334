@@ -124,7 +124,7 @@ export default function AboutPage() {
             {
               icon: "ShieldCheck",
               title: "Transparent Financing",
-              value: "0% Interest",
+              value: "0% Interest (Direct Billing)",
             },
           ]}
         />
