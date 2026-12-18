@@ -63,6 +63,14 @@ const MetricsIconCards = ({
         <GridOrCarousel>
           {metrics.map((metric) => {
             const IconComponent = resolveIcon(metric.icon);
+            const valLength = metric.value.length;
+            const valueStyle =
+              valLength > 20
+                ? "text-2xl sm:text-3xl lg:text-4xl font-semibold leading-tight text-center text-balance break-words max-w-full px-1"
+                : valLength > 10
+                ? "text-3xl sm:text-4xl lg:text-5xl font-semibold leading-tight text-center text-balance break-words max-w-full px-1"
+                : "text-5xl sm:text-6xl md:text-7xl xl:text-8xl font-semibold leading-none text-center truncate max-w-full";
+
             return (
               <div key={metric.value} className="flex flex-col items-center justify-center gap-3 xl:gap-3.5 2xl:gap-4 p-6 xl:p-7 2xl:p-8 min-h-70 xl:min-h-80 2xl:min-h-90 h-full card rounded">
                 <div className="flex items-center justify-center gap-2 min-w-0">
@@ -71,7 +79,7 @@ const MetricsIconCards = ({
                   </div>
                   <span className="text-xl truncate min-w-0">{metric.title}</span>
                 </div>
-                <span className="text-9xl md:text-8xl font-semibold leading-none truncate">{metric.value}</span>
+                <span className={valueStyle}>{metric.value}</span>
               </div>
             );
           })}
