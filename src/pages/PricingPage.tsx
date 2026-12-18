@@ -27,7 +27,7 @@ export default function PricingPage() {
         <PricingHighlightedCards
           textAnimation="slide-up"
           tag="Treatment Options & Fees"
-          title="Clear & Transparent Pricing Plans"
+          title="Direct Billing Available Pricing Plans"
           description="Select your preferred treatment option below. We offer 0% interest monthly payment options and direct insurance processing to fit your family budget."
           primaryButton={{ text: "Book a FREE Consultation Now", href: "/contact" }}
           className="py-10 md:py-14"
