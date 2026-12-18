@@ -69,7 +69,7 @@ export default function PricingPage() {
             {
               tag: "Orthodontic Re-Treatment",
               price: "Starting at $4,500",
-              description: "or ~$129/month with 0% interest financing",
+              description: "",
               features: [
                 "Relapse & alignment correction",
                 "Bite refinement & gap closure",
