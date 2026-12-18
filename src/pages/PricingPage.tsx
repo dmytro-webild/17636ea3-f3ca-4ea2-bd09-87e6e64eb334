@@ -58,7 +58,7 @@ export default function PricingPage() {
             {
               tag: "Early Orthodontic Intervention",
               price: "Starting at $1,500",
-              description: "or ~$99/month with 0% interest financing",
+              description: "or ~$63/Bi-Weekly with 0% interest financing",
               features: [
                 "Palatal expanders & space maintainers",
                 "Habit-breaking appliances",
