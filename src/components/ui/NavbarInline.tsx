@@ -26,7 +26,7 @@ const NavItem = ({ name, href, onClick }: NavItemProps) => {
     <a
       href={href}
       onClick={handleClick}
-      className={`relative py-1.5 text-[18px] font-medium transition-colors duration-200 inline-flex items-center whitespace-nowrap ${
+      className={`relative py-1 text-[13px] min-[980px]:text-[14px] min-[1180px]:text-[15px] xl:text-base font-medium tracking-tight transition-colors duration-200 inline-flex items-center whitespace-nowrap ${
         isActive
           ? "text-primary-cta after:w-full"
           : "text-foreground hover:text-primary-cta after:w-0"
@@ -43,12 +43,12 @@ const NavbarInline = ({ logo, logoImage, navItems, ctaButton }: NavbarInlineProp
 
   return (
     <nav data-section="navbar" className="fixed z-[100] top-4 left-1/2 -translate-x-1/2 w-content-width">
-      <div className="flex items-center justify-between px-3 sm:px-5 min-[900px]:px-6 lg:px-8 py-3 min-[900px]:py-3.5 lg:py-4 rounded-2xl backdrop-blur-md card border border-border/40 shadow-lg min-w-0">
+      <div className="flex items-center justify-between px-3 sm:px-5 min-[900px]:px-5 lg:px-7 py-2.5 sm:py-3 lg:py-3.5 rounded-2xl backdrop-blur-md card border border-border/40 shadow-lg min-w-0">
         {/* Brand Logo Anchor */}
         <a
           href="/"
           onClick={handleLogoClick}
-          className="pl-1 sm:pl-2 text-xs min-[900px]:text-sm lg:text-base font-bold tracking-tight text-foreground flex items-center gap-2 shrink-0 group relative"
+          className="pl-0 text-xs min-[900px]:text-sm lg:text-base font-bold tracking-tight text-foreground flex items-center gap-2 shrink-0 group relative"
         >
           {logoImage ? (
             <div className="relative flex items-center justify-center shrink-0">
@@ -67,8 +67,8 @@ const NavbarInline = ({ logo, logoImage, navItems, ctaButton }: NavbarInlineProp
         </a>
 
         {/* Navigation Menu & Actions on the Right */}
-        <div className="hidden min-[900px]:flex items-center gap-3 min-[900px]:gap-4 lg:gap-6 xl:gap-7 min-w-0">
-          <nav className="flex items-center gap-2 min-[900px]:gap-3.5 lg:gap-5 xl:gap-6 min-w-0 flex-nowrap">
+        <div className="hidden min-[900px]:flex items-center gap-2.5 min-[980px]:gap-4 min-[1180px]:gap-5 lg:gap-6 min-w-0">
+          <nav className="flex items-center gap-2 min-[980px]:gap-3 min-[1180px]:gap-4 lg:gap-5 min-w-0 flex-nowrap">
             {navItems.map((item) => (
               <NavItem
                 key={item.name}
@@ -77,7 +77,7 @@ const NavbarInline = ({ logo, logoImage, navItems, ctaButton }: NavbarInlineProp
               />
             ))}
           </nav>
-          <div className="hidden min-[900px]:block pl-3 min-[900px]:pl-4 lg:pl-5 border-l border-border/30 shrink-0">
+          <div className="hidden min-[900px]:block shrink-0">
             <Button text={ctaButton.text} href={ctaButton.href} variant="primary" animate={false} className="text-xs lg:text-sm px-3 lg:px-4 py-2 whitespace-nowrap" />
           </div>
         </div>
