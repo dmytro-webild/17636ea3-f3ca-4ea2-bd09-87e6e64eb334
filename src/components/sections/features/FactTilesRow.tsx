@@ -8,7 +8,7 @@ const factTiles = [
   },
   {
     icon: Percent,
-    title: "0% Interest In-House Financing",
+    title: "0% Interest In-House Financing (Direct Billing)",
   },
   {
     icon: Calendar,
