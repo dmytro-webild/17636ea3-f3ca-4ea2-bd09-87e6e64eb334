@@ -48,14 +48,14 @@ const NavbarInline = ({ logo, logoImage, navItems, ctaButton }: NavbarInlineProp
         <a
           href="/"
           onClick={handleLogoClick}
-          className="pl-0 text-xs min-[900px]:text-sm lg:text-base font-bold tracking-tight text-foreground flex items-center gap-2 shrink-0 group relative z-20 overflow-visible"
+          className="pl-0 text-xs min-[900px]:text-sm lg:text-base font-bold tracking-tight text-foreground flex items-center gap-2 shrink-0 group relative z-20"
         >
           {logoImage ? (
-            <div className="relative flex items-center justify-center shrink-0 overflow-visible">
+            <div className="relative flex items-center justify-center shrink-0">
               <img
                 src={logoImage}
                 alt={logo || "Logo"}
-                className="h-28 sm:h-36 min-[900px]:h-48 lg:h-64 xl:h-72 w-auto max-w-[220px] sm:max-w-[300px] min-[900px]:max-w-[420px] lg:max-w-[580px] xl:max-w-[680px] object-contain shrink-0 transition-transform duration-300 group-hover:scale-105 filter drop-shadow-md -mt-2 sm:-mt-3 min-[900px]:-mt-4 lg:-mt-5 -mb-16 sm:-mb-22 min-[900px]:-mb-30 lg:-mb-40 xl:-mb-44 -ml-1 sm:-ml-2 overflow-visible"
+                className="h-10 sm:h-12 min-[900px]:h-14 lg:h-16 w-auto max-w-[200px] sm:max-w-[260px] min-[900px]:max-w-[320px] lg:max-w-[380px] object-contain shrink-0 transition-transform duration-300 group-hover:scale-105 filter drop-shadow-sm"
               />
             </div>
           ) : (
