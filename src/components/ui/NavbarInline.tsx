@@ -43,19 +43,19 @@ const NavbarInline = ({ logo, logoImage, navItems, ctaButton }: NavbarInlineProp
 
   return (
     <nav data-section="navbar" className="fixed z-[100] top-4 left-1/2 -translate-x-1/2 w-content-width">
-      <div className="flex items-center justify-between px-3 sm:px-5 min-[900px]:px-5 lg:px-7 py-2.5 sm:py-3 lg:py-3.5 rounded-2xl backdrop-blur-md card border border-border/40 shadow-lg min-w-0">
+      <div className="flex items-center justify-between px-3 sm:px-5 min-[900px]:px-5 lg:px-7 py-2.5 sm:py-3 lg:py-3.5 rounded-2xl backdrop-blur-md card border border-border/40 shadow-lg min-w-0 overflow-visible">
         {/* Brand Logo Anchor */}
         <a
           href="/"
           onClick={handleLogoClick}
-          className="pl-0 text-xs min-[900px]:text-sm lg:text-base font-bold tracking-tight text-foreground flex items-center gap-2 shrink-0 group relative"
+          className="pl-0 text-xs min-[900px]:text-sm lg:text-base font-bold tracking-tight text-foreground flex items-center gap-2 shrink-0 group relative z-20 overflow-visible"
         >
           {logoImage ? (
-            <div className="relative flex items-center justify-center shrink-0">
+            <div className="relative flex items-center justify-center shrink-0 overflow-visible">
               <img
                 src={logoImage}
                 alt={logo || "Logo"}
-                className="h-12 sm:h-14 min-[900px]:h-16 lg:h-20 xl:h-24 w-auto max-w-[180px] sm:max-w-[220px] min-[900px]:max-w-[280px] lg:max-w-[340px] xl:max-w-[400px] object-contain shrink-0 transition-transform duration-300 group-hover:scale-105 filter drop-shadow-sm"
+                className="h-28 sm:h-36 min-[900px]:h-48 lg:h-64 xl:h-72 w-auto max-w-[220px] sm:max-w-[300px] min-[900px]:max-w-[420px] lg:max-w-[580px] xl:max-w-[680px] object-contain shrink-0 transition-transform duration-300 group-hover:scale-105 filter drop-shadow-md -mt-2 sm:-mt-3 min-[900px]:-mt-4 lg:-mt-5 -mb-16 sm:-mb-22 min-[900px]:-mb-30 lg:-mb-40 xl:-mb-44 -ml-1 sm:-ml-2 overflow-visible"
               />
             </div>
           ) : (
