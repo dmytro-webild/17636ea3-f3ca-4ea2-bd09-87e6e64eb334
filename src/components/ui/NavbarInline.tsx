@@ -55,7 +55,7 @@ const NavbarInline = ({ logo, logoImage, navItems, ctaButton }: NavbarInlineProp
               <img
                 src={logoImage}
                 alt={logo || "Logo"}
-                className="h-9 sm:h-10 min-[900px]:h-11 lg:h-12 xl:h-14 w-auto max-w-[140px] lg:max-w-[180px] object-contain shrink-0 transition-transform duration-300 group-hover:scale-105 filter drop-shadow-sm"
+                className="h-12 sm:h-14 min-[900px]:h-16 lg:h-20 xl:h-24 w-auto max-w-[180px] sm:max-w-[220px] min-[900px]:max-w-[280px] lg:max-w-[340px] xl:max-w-[400px] object-contain shrink-0 transition-transform duration-300 group-hover:scale-105 filter drop-shadow-sm"
               />
             </div>
           ) : (
