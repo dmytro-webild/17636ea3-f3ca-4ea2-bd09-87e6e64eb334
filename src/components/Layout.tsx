@@ -22,7 +22,7 @@ export default function Layout() {
         ]}
         ctaButton={{ text: "Book a FREE Consultation Now", href: "/contact" }}
       />
-      <main className="flex-grow pt-20 md:pt-24">
+      <main className="flex-grow pt-24 md:pt-32 lg:pt-36">
         <Outlet />
       </main>
       <FooterSimple
