@@ -26,7 +26,7 @@ const NavItem = ({ name, href, onClick }: NavItemProps) => {
     <a
       href={href}
       onClick={handleClick}
-      className={`relative py-1 text-[13px] min-[980px]:text-[14px] min-[1180px]:text-[15px] xl:text-base font-medium tracking-tight transition-colors duration-200 inline-flex items-center whitespace-nowrap ${
+      className={`relative py-1 text-[15px] min-[980px]:text-[16px] min-[1180px]:text-[17px] xl:text-[18px] font-medium tracking-tight transition-colors duration-200 inline-flex items-center whitespace-nowrap ${
         isActive
           ? "text-primary-cta after:w-full"
           : "text-foreground hover:text-primary-cta after:w-0"
@@ -43,7 +43,7 @@ const NavbarInline = ({ logo, logoImage, navItems, ctaButton }: NavbarInlineProp
 
   return (
     <nav data-section="navbar" className="fixed z-[100] top-4 left-1/2 -translate-x-1/2 w-content-width">
-      <div className="flex items-center justify-between px-3 sm:px-5 min-[900px]:px-5 lg:px-7 py-2.5 sm:py-3 lg:py-3.5 rounded-2xl backdrop-blur-md card border border-border/40 shadow-lg min-w-0 overflow-visible">
+      <div className="flex items-center justify-between px-3 sm:px-5 min-[900px]:px-5 lg:px-7 py-2.5 sm:py-3 lg:py-3.5 rounded-2xl backdrop-blur-md card border border-border/40 shadow-lg min-w-0 overflow-visible relative">
         {/* Brand Logo Anchor */}
         <a
           href="/"
@@ -51,39 +51,39 @@ const NavbarInline = ({ logo, logoImage, navItems, ctaButton }: NavbarInlineProp
           className="pl-0 text-xs min-[900px]:text-sm lg:text-base font-bold tracking-tight text-foreground flex items-center gap-2 shrink-0 group relative z-20"
         >
           {logoImage ? (
-            <div className="relative flex items-center justify-center shrink-0">
+            <div className="relative h-10 sm:h-12 min-[900px]:h-14 lg:h-16 w-[160px] sm:w-[200px] min-[900px]:w-[240px] lg:w-[280px] flex items-center shrink-0">
               <img
                 src={logoImage}
                 alt={logo || "Logo"}
-                className="h-10 sm:h-12 min-[900px]:h-14 lg:h-16 w-auto max-w-[200px] sm:max-w-[260px] min-[900px]:max-w-[320px] lg:max-w-[380px] object-contain shrink-0 transition-transform duration-300 group-hover:scale-105 filter drop-shadow-sm"
+                className="absolute top-1/2 -translate-y-1/2 left-0 h-[105px] sm:h-[125px] min-[900px]:h-[145px] lg:h-[165px] w-auto max-w-[210px] sm:max-w-[270px] min-[900px]:max-w-[330px] lg:max-w-[390px] object-contain shrink-0 transition-transform duration-300 group-hover:scale-105 filter drop-shadow-md z-30"
               />
             </div>
           ) : (
             <span className="w-2.5 h-2.5 rounded-full bg-primary-cta inline-block" />
           )}
           {logo.trim() ? (
-            <span className="font-extrabold tracking-wider text-xs min-[900px]:text-sm lg:text-base">{logo}</span>
+            <span className="font-extrabold tracking-wider text-base min-[900px]:text-lg lg:text-xl">{logo}</span>
           ) : null}
         </a>
 
-        {/* Navigation Menu & Actions on the Right */}
-        <div className="hidden min-[900px]:flex items-center gap-2.5 min-[980px]:gap-4 min-[1180px]:gap-5 lg:gap-6 min-w-0">
-          <nav className="flex items-center gap-2 min-[980px]:gap-3 min-[1180px]:gap-4 lg:gap-5 min-w-0 flex-nowrap">
-            {navItems.map((item) => (
-              <NavItem
-                key={item.name}
-                name={item.name}
-                href={item.href}
-              />
-            ))}
-          </nav>
-          <div className="hidden min-[900px]:block shrink-0">
-            <Button text={ctaButton.text} href={ctaButton.href} variant="primary" animate={false} className="text-xs lg:text-sm px-3 lg:px-4 py-2 whitespace-nowrap" />
-          </div>
+        {/* Centralized Navigation Menu */}
+        <nav className="hidden min-[900px]:flex items-center justify-center gap-2.5 min-[980px]:gap-3.5 min-[1180px]:gap-4.5 lg:gap-5.5 flex-1 mx-2 min-[980px]:mx-4 min-w-0 flex-nowrap z-10">
+          {navItems.map((item) => (
+            <NavItem
+              key={item.name}
+              name={item.name}
+              href={item.href}
+            />
+          ))}
+        </nav>
+
+        {/* Action Button */}
+        <div className="hidden min-[900px]:block shrink-0 z-20">
+          <Button text={ctaButton.text} href={ctaButton.href} variant="primary" animate={false} className="text-sm lg:text-base px-3.5 lg:px-4.5 py-2.5 whitespace-nowrap" />
         </div>
 
         {/* Mobile Menu Button */}
-        <div className="flex items-center gap-2 min-[900px]:hidden">
+        <div className="flex items-center gap-2 min-[900px]:hidden z-20">
           <button
             type="button"
             onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
@@ -115,7 +115,7 @@ const NavbarInline = ({ logo, logoImage, navItems, ctaButton }: NavbarInlineProp
               variant="primary"
               animate={false}
               onClick={() => setMobileMenuOpen(false)}
-              className="w-full"
+              className="w-full text-sm sm:text-base py-2.5"
             />
           </div>
         </div>
