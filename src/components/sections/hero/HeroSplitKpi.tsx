@@ -71,7 +71,7 @@ const HeroSplitKpi = ({
   }, []);
 
   return (
-    <section aria-label="Hero section" className="relative flex items-center py-8 md:py-12">
+    <section aria-label="Hero section" className="relative flex items-center py-8 md:py-12 overflow-x-clip">
       <HeroBackgroundSlot />
       <div className="flex flex-col md:flex-row items-center gap-6 md:gap-10 w-content-width mx-auto">
         <div className="w-full md:w-1/2">
