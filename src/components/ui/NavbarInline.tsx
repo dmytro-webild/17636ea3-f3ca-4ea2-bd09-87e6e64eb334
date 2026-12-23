@@ -26,7 +26,7 @@ const NavItem = ({ name, href, onClick }: NavItemProps) => {
     <a
       href={href}
       onClick={handleClick}
-      className={`relative py-1 text-base font-medium tracking-tight transition-colors duration-200 inline-flex items-center whitespace-nowrap shrink-0 ${
+      className={`relative py-1 text-[1.0625rem] min-[1600px]:text-[1.125rem] font-medium tracking-tight transition-colors duration-200 inline-flex items-center whitespace-nowrap shrink-0 ${
         isActive
           ? "text-primary-cta after:w-full"
           : "text-foreground hover:text-primary-cta after:w-0"
@@ -50,7 +50,7 @@ const NavbarInline = ({ logo, logoImage, navItems, ctaButton }: NavbarInlineProp
       const availableWidth = barRef.current.clientWidth;
       const requiredWidth = measureRef.current.scrollWidth;
       const isNarrow = window.innerWidth < 768;
-      const isOverflowing = requiredWidth + 24 > availableWidth;
+      const isOverflowing = requiredWidth + 16 > availableWidth;
       setShouldUseHamburger(isNarrow || isOverflowing);
     };
 
@@ -76,28 +76,28 @@ const NavbarInline = ({ logo, logoImage, navItems, ctaButton }: NavbarInlineProp
         aria-hidden="true"
         className="absolute top-0 left-0 invisible pointer-events-none opacity-0 flex items-center justify-between px-5 md:px-6 py-3 md:py-3.5 w-max max-w-none whitespace-nowrap -z-50"
       >
-        <div className="pl-0 text-base font-bold tracking-tight flex items-center gap-2 shrink-0">
+        <div className="flex items-center shrink-0">
           {logoImage ? (
-            <div className="h-10 md:h-12 flex items-center shrink-0">
+            <div className="h-[2.75rem] md:h-[3.5rem] flex items-center shrink-0">
               <img
                 src={logoImage}
-                alt=""
-                className="h-full w-auto max-w-[14rem] md:max-w-[18rem] object-contain shrink-0"
+                alt="Stillwater Orthodontics"
+                className="h-[2.75rem] md:h-[3.5rem] w-auto object-contain shrink-0"
               />
             </div>
           ) : (
             <span className="w-2.5 h-2.5 rounded-full bg-primary-cta inline-block" />
           )}
-          {logo.trim() ? (
-            <span className="font-extrabold tracking-wider text-base md:text-lg">{logo}</span>
+          {logo && logo.trim() ? (
+            <span className="font-extrabold tracking-wider text-base md:text-lg ml-2">{logo}</span>
           ) : null}
         </div>
 
-        <div className="flex items-center justify-center gap-4 lg:gap-6 mx-4 min-w-0 flex-nowrap">
+        <div className="flex items-center justify-center gap-[1.75rem] min-[1600px]:gap-[2.25rem] mx-[2rem] min-w-0 flex-nowrap shrink-0">
           {navItems.map((item) => (
             <span
               key={item.name}
-              className="py-1 text-base font-medium tracking-tight whitespace-nowrap"
+              className="py-1 text-[1.0625rem] min-[1600px]:text-[1.125rem] font-medium tracking-tight whitespace-nowrap"
             >
               {item.name}
             </span>
@@ -105,7 +105,7 @@ const NavbarInline = ({ logo, logoImage, navItems, ctaButton }: NavbarInlineProp
         </div>
 
         <div className="shrink-0">
-          <span className="inline-block text-base px-6 py-2.5 whitespace-nowrap primary-button rounded font-medium">
+          <span className="inline-block text-[1.0625rem] min-[1600px]:text-[1.125rem] px-6 py-2.5 whitespace-nowrap primary-button rounded font-medium">
             {ctaButton.text}
           </span>
         </div>
@@ -122,24 +122,24 @@ const NavbarInline = ({ logo, logoImage, navItems, ctaButton }: NavbarInlineProp
           className="pl-0 text-base font-bold tracking-tight text-foreground flex items-center gap-2 shrink-0 group relative z-20"
         >
           {logoImage ? (
-            <div className="h-10 md:h-12 flex items-center shrink-0">
+            <div className="h-[2.75rem] md:h-[3.5rem] flex items-center shrink-0">
               <img
                 src={logoImage}
-                alt={logo || "Logo"}
-                className="h-full w-auto max-w-[14rem] md:max-w-[18rem] object-contain shrink-0 transition-transform duration-300 group-hover:scale-105 filter drop-shadow-sm z-30"
+                alt="Stillwater Orthodontics"
+                className="h-[2.75rem] md:h-[3.5rem] w-auto object-contain shrink-0 transition-transform duration-300 group-hover:scale-105 filter drop-shadow-sm z-30"
               />
             </div>
           ) : (
             <span className="w-2.5 h-2.5 rounded-full bg-primary-cta inline-block" />
           )}
-          {logo.trim() ? (
+          {logo && logo.trim() ? (
             <span className="font-extrabold tracking-wider text-base md:text-lg">{logo}</span>
           ) : null}
         </a>
 
         {/* Centralized Navigation Menu */}
         {!shouldUseHamburger && (
-          <nav className="flex items-center justify-center gap-4 lg:gap-6 flex-1 mx-4 min-w-0 flex-nowrap z-10 overflow-hidden">
+          <nav className="flex items-center justify-center gap-[1.75rem] min-[1600px]:gap-[2.25rem] flex-1 mx-[2rem] min-w-0 flex-nowrap z-10 overflow-hidden">
             {navItems.map((item) => (
               <NavItem
                 key={item.name}
@@ -158,7 +158,7 @@ const NavbarInline = ({ logo, logoImage, navItems, ctaButton }: NavbarInlineProp
               href={ctaButton.href}
               variant="primary"
               animate={false}
-              className="text-base whitespace-nowrap"
+              className="text-[1.0625rem] min-[1600px]:text-[1.125rem] font-medium whitespace-nowrap"
             />
           </div>
         )}
@@ -198,7 +198,7 @@ const NavbarInline = ({ logo, logoImage, navItems, ctaButton }: NavbarInlineProp
               variant="primary"
               animate={false}
               onClick={() => setMobileMenuOpen(false)}
-              className="w-full text-base py-2.5"
+              className="w-full text-[1.0625rem] py-2.5"
             />
           </div>
         </div>

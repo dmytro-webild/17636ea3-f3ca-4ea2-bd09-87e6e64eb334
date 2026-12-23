@@ -9,8 +9,8 @@ export default function Layout() {
     <StyleProvider buttonVariant="default" siteBackground="aurora" heroBackground="none">
       <SiteBackgroundSlot />
       <NavbarInline
-        logo=" "
-        logoImage="https://storage.googleapis.com/webild/users/user_3MGLJMV28y8bVnP1IkR5dvWEUbT/uploaded-1795122015742-6ti3zo6g.png"
+        logo=""
+        logoImage="https://storage.googleapis.com/webild/users/user_3MGLJMV28y8bVnP1IkR5dvWEUbT/uploaded-1797993857093-ywb8o3ld.png"
         navItems={[
           { name: "Home", href: "/" },
           { name: "About", href: "/about" },
