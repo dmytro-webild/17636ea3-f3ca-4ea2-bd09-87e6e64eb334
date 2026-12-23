@@ -19,63 +19,75 @@
   --radius: 1rem;
 
   /* @layout/content-width/spacious */
-  --width-content-width: clamp(40rem, 67.5vw, 61rem);
+  --width-content-width: 61rem;
 
   /* @utilities/masks */
   --vw-1_5: 1.35rem;
   --width-x-padding-mask-fade: 4.5rem;
 
   /* @layout/carousel */
-  --width-carousel-padding: calc((100vw - var(--width-content-width)) / 2 + 1px - 1rem);
-  --width-carousel-padding-controls: calc((100vw - var(--width-content-width)) / 2 + 1px);
+  --width-carousel-padding: calc((100% - var(--width-content-width)) / 2 + 1px - 1rem);
+  --width-carousel-padding-controls: calc((100% - var(--width-content-width)) / 2 + 1px);
   --width-carousel-item-2: calc(var(--width-content-width) / 2 - var(--vw-1_5) / 2);
   --width-carousel-item-3: calc(var(--width-content-width) / 3 - var(--vw-1_5) / 3 * 2);
   --width-carousel-item-4: calc(var(--width-content-width) / 4 - var(--vw-1_5) / 4 * 3);
 
-  /* @typography/text-sizing/medium */
-  --text-2xs: clamp(0.465rem, 0.62vw, 0.62rem);
-  --text-xs: clamp(0.54rem, 0.72vw, 0.72rem);
-  --text-sm: clamp(0.615rem, 0.82vw, 0.82rem);
-  --text-base: clamp(0.69rem, 0.92vw, 0.92rem);
-  --text-lg: clamp(0.75rem, 1vw, 1rem);
-  --text-xl: clamp(0.825rem, 1.1vw, 1.1rem);
-  --text-2xl: clamp(0.975rem, 1.3vw, 1.3rem);
-  --text-3xl: clamp(1.2rem, 1.6vw, 1.6rem);
-  --text-4xl: clamp(1.5rem, 2vw, 2rem);
-  --text-5xl: clamp(2.025rem, 2.75vw, 2.75rem);
-  --text-6xl: clamp(2.475rem, 3.3vw, 3.3rem);
-  --text-7xl: clamp(3rem, 4vw, 4rem);
-  --text-8xl: clamp(3.5rem, 4.5vw, 4.5rem);
-  --text-9xl: clamp(5.25rem, 7vw, 7rem);
+  /* @typography/text-sizing/fixed-rem */
+  --text-2xs: 0.75rem;
+  --text-xs: 0.875rem;
+  --text-sm: 0.9375rem;
+  --text-base: 1rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.375rem;
+  --text-2xl: 1.625rem;
+  --text-3xl: 2rem;
+  --text-4xl: 2.5rem;
+  --text-5xl: 3rem;
+  --text-6xl: 3.75rem;
+  --text-7xl: 4.5rem;
+  --text-8xl: 5.5rem;
+  --text-9xl: 7rem;
 }
 
-/* Smaller laptops (< 14" MacBook) */
-@media (max-width: 1440px) and (min-width: 769px) {
+@media (max-width: 1024px) {
   :root {
-    --width-content-width: 80vw;
+    --width-content-width: 50rem;
+    --text-2xs: 0.75rem;
+    --text-xs: 0.8125rem;
+    --text-sm: 0.875rem;
+    --text-base: 1rem;
+    --text-lg: 1.0625rem;
+    --text-xl: 1.25rem;
+    --text-2xl: 1.375rem;
+    --text-3xl: 1.75rem;
+    --text-4xl: 2.125rem;
+    --text-5xl: 2.5rem;
+    --text-6xl: 3rem;
+    --text-7xl: 3.5rem;
+    --text-8xl: 4rem;
+    --text-9xl: 5rem;
   }
 }
 
-/* @typography/text-sizing/medium (mobile) */
 @media (max-width: 768px) {
   :root {
-    --text-2xs: 2.5vw;
-    --text-xs: 2.75vw;
-    --text-sm: 3vw;
-    --text-base: 3.25vw;
-    --text-lg: 3.5vw;
-    --text-xl: 4.25vw;
-    --text-2xl: 5vw;
-    --text-3xl: 6vw;
-    --text-4xl: 7vw;
-    --text-5xl: 7.5vw;
-    --text-6xl: 8.5vw;
-    --text-7xl: 10vw;
-    --text-8xl: 12vw;
-    --text-9xl: 14vw;
-    --width-content-width: 85vw;
-    --width-carousel-padding: calc((100vw - var(--width-content-width)) / 2 + 1px - 1rem);
-    --width-carousel-padding-controls: calc((100vw - var(--width-content-width)) / 2 + 1px);
+    --text-2xs: 0.75rem;
+    --text-xs: 0.8125rem;
+    --text-sm: 0.875rem;
+    --text-base: 1rem;
+    --text-lg: 1rem;
+    --text-xl: 1.125rem;
+    --text-2xl: 1.25rem;
+    --text-3xl: 1.5rem;
+    --text-4xl: 1.75rem;
+    --text-5xl: 2rem;
+    --text-6xl: 2.25rem;
+    --text-7xl: 2.5rem;
+    --text-8xl: 3rem;
+    --text-9xl: 3.5rem;
+    --width-content-width: calc(100% - 2rem);
+    --width-carousel-padding: 1rem;
+    --width-carousel-padding-controls: 1rem;
     --width-carousel-item-2: var(--width-content-width);
     --width-carousel-item-3: var(--width-content-width);
     --width-carousel-item-4: var(--width-content-width);
