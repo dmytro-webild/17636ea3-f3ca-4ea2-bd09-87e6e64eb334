@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useState, useRef, useEffect } from "react";
 import { useLocation } from "react-router-dom";
 import { Menu, X } from "lucide-react";
 import Button from "@/components/ui/Button";
@@ -26,7 +26,7 @@ const NavItem = ({ name, href, onClick }: NavItemProps) => {
     <a
       href={href}
       onClick={handleClick}
-      className={`relative py-1 text-[11.5px] min-[980px]:text-[13px] min-[1080px]:text-[14px] min-[1200px]:text-[15px] min-[1320px]:text-[16px] min-[1480px]:text-[17px] min-[1650px]:text-[18px] font-medium tracking-tight transition-colors duration-200 inline-flex items-center whitespace-nowrap shrink-0 ${
+      className={`relative py-1 text-base font-medium tracking-tight transition-colors duration-200 inline-flex items-center whitespace-nowrap shrink-0 ${
         isActive
           ? "text-primary-cta after:w-full"
           : "text-foreground hover:text-primary-cta after:w-0"
@@ -39,65 +39,148 @@ const NavItem = ({ name, href, onClick }: NavItemProps) => {
 
 const NavbarInline = ({ logo, logoImage, navItems, ctaButton }: NavbarInlineProps) => {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+  const [shouldUseHamburger, setShouldUseHamburger] = useState(false);
   const handleLogoClick = useButtonClick("/");
+  const barRef = useRef<HTMLDivElement>(null);
+  const measureRef = useRef<HTMLDivElement>(null);
+
+  useEffect(() => {
+    const checkFit = () => {
+      if (!barRef.current || !measureRef.current) return;
+      const availableWidth = barRef.current.clientWidth;
+      const requiredWidth = measureRef.current.scrollWidth;
+      const isNarrow = window.innerWidth < 768;
+      const isOverflowing = requiredWidth + 24 > availableWidth;
+      setShouldUseHamburger(isNarrow || isOverflowing);
+    };
+
+    checkFit();
+    const observer = new ResizeObserver(checkFit);
+    if (barRef.current) observer.observe(barRef.current);
+    if (measureRef.current) observer.observe(measureRef.current);
+    window.addEventListener("resize", checkFit);
+    return () => {
+      observer.disconnect();
+      window.removeEventListener("resize", checkFit);
+    };
+  }, [navItems, logo, ctaButton, logoImage]);
 
   return (
-    <nav data-section="navbar" className="fixed z-[100] top-4 left-1/2 -translate-x-1/2 w-content-width">
-      <div className="flex items-center justify-between px-3 sm:px-5 min-[900px]:px-4 lg:px-7 py-2.5 sm:py-3 lg:py-3.5 rounded-2xl backdrop-blur-md card border border-border/40 shadow-lg min-w-0 overflow-visible relative">
-        {/* Brand Logo Anchor */}
-        <a
-          href="/"
-          onClick={handleLogoClick}
-          className="pl-0 text-xs min-[900px]:text-sm lg:text-base font-bold tracking-tight text-foreground flex items-center gap-2 shrink-0 group relative z-20"
-        >
+    <nav
+      data-section="navbar"
+      className="fixed z-[100] top-4 left-1/2 -translate-x-1/2 w-content-width max-w-[calc(100%-2rem)]"
+    >
+      {/* Off-DOM measuring element to calculate required inline width without causing render loops */}
+      <div
+        ref={measureRef}
+        aria-hidden="true"
+        className="absolute top-0 left-0 invisible pointer-events-none opacity-0 flex items-center justify-between px-5 md:px-6 py-3 md:py-3.5 w-max max-w-none whitespace-nowrap -z-50"
+      >
+        <div className="pl-0 text-base font-bold tracking-tight flex items-center gap-2 shrink-0">
           {logoImage ? (
-            <div className="relative h-10 sm:h-12 min-[900px]:h-14 lg:h-16 w-[160px] sm:w-[200px] min-[900px]:w-[240px] lg:w-[280px] flex items-center shrink-0">
+            <div className="h-10 md:h-12 flex items-center shrink-0">
               <img
                 src={logoImage}
-                alt={logo || "Logo"}
-                className="absolute top-1/2 -translate-y-1/2 left-0 h-[105px] sm:h-[125px] min-[900px]:h-[145px] lg:h-[165px] w-auto max-w-[210px] sm:max-w-[270px] min-[900px]:max-w-[330px] lg:max-w-[390px] object-contain shrink-0 transition-transform duration-300 group-hover:scale-105 filter drop-shadow-md z-30"
+                alt=""
+                className="h-full w-auto max-w-[14rem] md:max-w-[18rem] object-contain shrink-0"
               />
             </div>
           ) : (
             <span className="w-2.5 h-2.5 rounded-full bg-primary-cta inline-block" />
           )}
           {logo.trim() ? (
-            <span className="font-extrabold tracking-wider text-base min-[900px]:text-lg lg:text-xl">{logo}</span>
+            <span className="font-extrabold tracking-wider text-base md:text-lg">{logo}</span>
+          ) : null}
+        </div>
+
+        <div className="flex items-center justify-center gap-4 lg:gap-6 mx-4 min-w-0 flex-nowrap">
+          {navItems.map((item) => (
+            <span
+              key={item.name}
+              className="py-1 text-base font-medium tracking-tight whitespace-nowrap"
+            >
+              {item.name}
+            </span>
+          ))}
+        </div>
+
+        <div className="shrink-0">
+          <span className="inline-block text-base px-6 py-2.5 whitespace-nowrap primary-button rounded font-medium">
+            {ctaButton.text}
+          </span>
+        </div>
+      </div>
+
+      <div
+        ref={barRef}
+        className="flex items-center justify-between px-5 md:px-6 py-3 md:py-3.5 card rounded relative w-full min-w-0"
+      >
+        {/* Brand Logo Anchor */}
+        <a
+          href="/"
+          onClick={handleLogoClick}
+          className="pl-0 text-base font-bold tracking-tight text-foreground flex items-center gap-2 shrink-0 group relative z-20"
+        >
+          {logoImage ? (
+            <div className="h-10 md:h-12 flex items-center shrink-0">
+              <img
+                src={logoImage}
+                alt={logo || "Logo"}
+                className="h-full w-auto max-w-[14rem] md:max-w-[18rem] object-contain shrink-0 transition-transform duration-300 group-hover:scale-105 filter drop-shadow-sm z-30"
+              />
+            </div>
+          ) : (
+            <span className="w-2.5 h-2.5 rounded-full bg-primary-cta inline-block" />
+          )}
+          {logo.trim() ? (
+            <span className="font-extrabold tracking-wider text-base md:text-lg">{logo}</span>
           ) : null}
         </a>
 
         {/* Centralized Navigation Menu */}
-        <nav className="hidden min-[900px]:flex items-center justify-center gap-1 min-[980px]:gap-2 min-[1080px]:gap-2.5 min-[1200px]:gap-3.5 min-[1320px]:gap-4 min-[1480px]:gap-4.5 min-[1650px]:gap-5 flex-1 mx-1 min-[980px]:mx-2.5 min-w-0 flex-nowrap z-10 overflow-hidden">
-          {navItems.map((item) => (
-            <NavItem
-              key={item.name}
-              name={item.name}
-              href={item.href}
-            />
-          ))}
-        </nav>
+        {!shouldUseHamburger && (
+          <nav className="flex items-center justify-center gap-4 lg:gap-6 flex-1 mx-4 min-w-0 flex-nowrap z-10 overflow-hidden">
+            {navItems.map((item) => (
+              <NavItem
+                key={item.name}
+                name={item.name}
+                href={item.href}
+              />
+            ))}
+          </nav>
+        )}
 
         {/* Action Button */}
-        <div className="hidden min-[900px]:block shrink-0 z-20">
-          <Button text={ctaButton.text} href={ctaButton.href} variant="primary" animate={false} className="text-xs min-[1080px]:text-sm lg:text-base px-2.5 min-[980px]:px-3 min-[1080px]:px-3.5 lg:px-4.5 py-2 lg:py-2.5 whitespace-nowrap" />
-        </div>
+        {!shouldUseHamburger && (
+          <div className="shrink-0 z-20">
+            <Button
+              text={ctaButton.text}
+              href={ctaButton.href}
+              variant="primary"
+              animate={false}
+              className="text-base whitespace-nowrap"
+            />
+          </div>
+        )}
 
-        {/* Mobile Menu Button */}
-        <div className="flex items-center gap-2 min-[900px]:hidden z-20">
-          <button
-            type="button"
-            onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-            className="p-2 text-foreground hover:text-primary-cta rounded-lg transition-colors focus:outline-none"
-            aria-label="Toggle Navigation Menu"
-          >
-            {mobileMenuOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
-          </button>
-        </div>
+        {/* Mobile / Overflow Hamburger Menu Button */}
+        {shouldUseHamburger && (
+          <div className="flex items-center gap-2 z-20">
+            <button
+              type="button"
+              onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
+              className="p-2 text-foreground hover:text-primary-cta rounded transition-colors focus:outline-none"
+              aria-label="Toggle Navigation Menu"
+            >
+              {mobileMenuOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
+            </button>
+          </div>
+        )}
       </div>
 
-      {/* Mobile Dropdown Menu */}
-      {mobileMenuOpen && (
-        <div className="min-[900px]:hidden mt-2 p-5 rounded-2xl card backdrop-blur-xl border border-border/40 shadow-xl flex flex-col gap-4 animate-in fade-in slide-in-from-top-2 duration-200">
+      {/* Mobile / Overflow Dropdown Menu */}
+      {shouldUseHamburger && mobileMenuOpen && (
+        <div className="mt-2 p-5 rounded card flex flex-col gap-4 animate-in fade-in slide-in-from-top-2 duration-200">
           <div className="flex flex-col gap-3">
             {navItems.map((item) => (
               <NavItem
@@ -108,14 +191,14 @@ const NavbarInline = ({ logo, logoImage, navItems, ctaButton }: NavbarInlineProp
               />
             ))}
           </div>
-          <div className="pt-2 border-t border-border/30">
+          <div className="pt-3 border-t border-border/30">
             <Button
               text={ctaButton.text}
               href={ctaButton.href}
               variant="primary"
               animate={false}
               onClick={() => setMobileMenuOpen(false)}
-              className="w-full text-sm sm:text-base py-2.5"
+              className="w-full text-base py-2.5"
             />
           </div>
         </div>
