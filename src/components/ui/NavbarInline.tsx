@@ -26,7 +26,7 @@ const NavItem = ({ name, href, onClick }: NavItemProps) => {
     <a
       href={href}
       onClick={handleClick}
-      className={`relative py-1 text-[1.0625rem] min-[1600px]:text-[1.125rem] font-medium tracking-tight transition-colors duration-200 inline-flex items-center whitespace-nowrap shrink-0 ${
+      className={`relative py-1 text-[1.0625rem] font-medium tracking-tight transition-colors duration-200 inline-flex items-center whitespace-nowrap shrink-0 ${
         isActive
           ? "text-primary-cta after:w-full"
           : "text-foreground hover:text-primary-cta after:w-0"
@@ -93,11 +93,11 @@ const NavbarInline = ({ logo, logoImage, navItems, ctaButton }: NavbarInlineProp
           ) : null}
         </div>
 
-        <div className="flex items-center justify-center gap-[1.75rem] min-[1600px]:gap-[2.25rem] mx-[2rem] min-w-0 flex-nowrap shrink-0">
+        <div className="flex items-center justify-center gap-[1.75rem] mx-[2rem] min-w-0 flex-nowrap shrink-0">
           {navItems.map((item) => (
             <span
               key={item.name}
-              className="py-1 text-[1.0625rem] min-[1600px]:text-[1.125rem] font-medium tracking-tight whitespace-nowrap"
+              className="py-1 text-[1.0625rem] font-medium tracking-tight whitespace-nowrap"
             >
               {item.name}
             </span>
@@ -105,7 +105,7 @@ const NavbarInline = ({ logo, logoImage, navItems, ctaButton }: NavbarInlineProp
         </div>
 
         <div className="shrink-0">
-          <span className="inline-block text-[1.0625rem] min-[1600px]:text-[1.125rem] px-6 py-2.5 whitespace-nowrap primary-button rounded font-medium">
+          <span className="inline-block text-[1.0625rem] px-6 py-2.5 whitespace-nowrap primary-button rounded font-medium">
             {ctaButton.text}
           </span>
         </div>
@@ -139,7 +139,7 @@ const NavbarInline = ({ logo, logoImage, navItems, ctaButton }: NavbarInlineProp
 
         {/* Centralized Navigation Menu */}
         {!shouldUseHamburger && (
-          <nav className="flex items-center justify-center gap-[1.75rem] min-[1600px]:gap-[2.25rem] flex-1 mx-[2rem] min-w-0 flex-nowrap z-10 overflow-hidden">
+          <nav className="flex items-center justify-center gap-[1.75rem] flex-1 mx-[2rem] min-w-0 flex-nowrap z-10 overflow-hidden">
             {navItems.map((item) => (
               <NavItem
                 key={item.name}
@@ -158,7 +158,7 @@ const NavbarInline = ({ logo, logoImage, navItems, ctaButton }: NavbarInlineProp
               href={ctaButton.href}
               variant="primary"
               animate={false}
-              className="text-[1.0625rem] min-[1600px]:text-[1.125rem] font-medium whitespace-nowrap"
+              className="text-[1.0625rem] font-medium whitespace-nowrap"
             />
           </div>
         )}
